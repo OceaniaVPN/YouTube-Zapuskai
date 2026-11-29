@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:51:10+00:00",
+  "updatedAt": "2026-11-29T09:47:57+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -378,6 +378,14 @@
       "source": "Sostav.ru",
       "regions": [],
       "summary": "Как белые списки изменили коммуникации с клиентами Sostav.ru"
+    },
+    {
+      "title": "Только один региональный сервис Кубани включили в «белые списки» - Деловая Газета.Юг",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZQ3lRQS1lWS01bTZFRmxUa2RYN0M0WGxoLVRmTWVXcWZQeGVCdldYRDNyQVBiaVlXMjlVSXhJMktzckplOUN6aEk5dUNHX1pYd3c?oc=5",
+      "date": "Tue, 09 Jun 2026 07:00:00 GMT",
+      "source": "Деловая Газета.Юг",
+      "regions": [],
+      "summary": "Только один региональный сервис Кубани включили в «белые списки» Деловая Газета.Юг"
     },
     {
       "title": "Власти разрабатывают единые понятные правила, по которым сайты попадут в «белый список» - ZOOM.CNews.ru",
@@ -1271,14 +1279,6 @@
       "source": "Men Today",
       "regions": [],
       "summary": "Минцифры разработает единые правила включения сайтов в «белый список» Men Today"
-    },
-    {
-      "title": "Минцифры готовит единые правила для \"белого списка\" сайтов - Amic.ru",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR1lwV3FpUXJta2lNYTRQUDhFbG02MVRTa1FVbVdJZy1PcWt2cVFpNndzbXM0d1ZiZElUTjlHX3hyZXBfMEo5UG5QTnVISzJRTUFsWm9QbFhDNVkyc2pJa3hYc19JUHF4Ym9pX3M4SzFGM3Zsa3NLMkhHNzBmUVRTOWM0ZjAxOEd3RndjN2FEQmhFSWPSAUtBVV95cUxNUFJUVUtPOEtjcXUxN2xGY294RF9FbmJ5QkNabUpUQ2dOb2RmUVdvemFrNDNjanVkQzlKZlBQNnNZUGRTVGtmbDhOOU0?oc=5",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Amic.ru",
-      "regions": [],
-      "summary": "Минцифры готовит единые правила для \"белого списка\" сайтов Amic.ru"
     }
   ]
 }
