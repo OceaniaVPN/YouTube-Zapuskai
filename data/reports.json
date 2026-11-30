@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:04:56+00:00",
+  "updatedAt": "2026-11-30T10:57:59+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -118,6 +118,14 @@
         "Оренбургская область"
       ],
       "summary": "Связь ограничили. В Оренбурге действуют «белые списки» Оренбург Медиа"
+    },
+    {
+      "title": "«Белый список» сайтов, которые функционируют при ограничении мобильного интернета - Панорама ПРО",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnlpbkVKV1MySzVNOVdFdU11QWFxdG5hUE1WU3dCQmNoZmczbi1jNXYzY3kwUm9XWnZXQVVCbDYyODJRZ3NES3g4Z1dXMFdrN1V0NkItUTlaQkQyLVYtWUtzRXZXbmtmVE5oTmFJSkR2MEg4ZFhOT3JfZUVqNExKTG9IVjJqT3VBTzkyVG1oX2FuQ0toWk1KMlVZZlJDN0lLQWZ3ZllHUQ?oc=5",
+      "date": "Wed, 11 Mar 2026 07:00:00 GMT",
+      "source": "Панорама ПРО",
+      "regions": [],
+      "summary": "«Белый список» сайтов, которые функционируют при ограничении мобильного интернета Панорама ПРО"
     },
     {
       "title": "Власти раскрыли «белый список» Кузбасса: какие сервисы будут открываться при ограничении мобильного интернета - NGS42.RU",
@@ -1110,6 +1118,22 @@
       "summary": "Минцифры хочет изолировать IP-адреса сайтов из белого списка Anti-Malware.ru"
     },
     {
+      "title": "РСХБ включен в \"белый список\" интернет-сервисов - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uUHpQd29HWVpCa0FqdmJ1eHZlVnByTUVsQmVzdlhEbmdZREZDaHV3bUVSaS1hcU9rbFc3MHFiR2tBLUpkVjlreUs3MNIBS0FVX3lxTE1uUHpQd29HWVpCa0FqdmJ1eHZlVnByTUVsQmVzdlhEbmdZREZDaHV3bUVSaS1hcU9rbFc3MHFiR2tBLUpkVjlreUs3MA?oc=5",
+      "date": "Mon, 30 Nov 2026 06:22:00 GMT",
+      "source": "Интерфакс",
+      "regions": [],
+      "summary": "РСХБ включен в \"белый список\" интернет-сервисов Интерфакс"
+    },
+    {
+      "title": "РСХБ включен в \"белый список\" сервисов - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xOXRuU0tHUkpRMGlLR2tpTnl1SDRwWjUtVFFGenJkQWpLZXl2aEstaUsyQ3FydlNBM1VncEp5S1dmcXBLRDVMRVloWDhEdXBTOXfSAUtBVV95cUxQRVBSN0ZZc3ZuWThLMlgzWWQ3NmlSQnVjTVVUSFl4YUlWdlFGeTdKVFdJU2llMWlEMGpVNVR1QlJoVHJIR1pLaTdyMEE?oc=5",
+      "date": "Mon, 30 Nov 2026 06:08:00 GMT",
+      "source": "Интерфакс",
+      "regions": [],
+      "summary": "РСХБ включен в \"белый список\" сервисов Интерфакс"
+    },
+    {
       "title": "«Белые списки». В Оренбурге ограничили мобильный интернет - Оренбург Медиа",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKUVBrMHlvOS1fRnpMRlREUWlfb2p0SXYzQ204MzdNb180R3ZMR0c0WDFGbXllT0x4Mk9yV2g2NFZncGx1M2xN0gFPQVVfeXFMTURlaDhOWHRFT2VmcFdRWko4ZXB6cERlSl9CVVpjUjdKOG1Hd21FNm9kQTFYUS1YakNLNjZId2dLUTFXS0tnNW95UWtTb3BISQ?oc=5",
       "date": "Mon, 28 Sep 2026 07:00:00 GMT",
@@ -1255,30 +1279,6 @@
       "source": "rb.ru",
       "regions": [],
       "summary": "Минцифры разработает единые правила включения сайтов в «белые списки» rb.ru"
-    },
-    {
-      "title": "«Белый список» сайтов в России сделают понятнее: Минцифры совершенствует правила - Первый технический",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXzZGYjVSTWtIS2lWZGpubWpzYXpwWUJPcFdvc08waU9DQ1dPYzFKT01DTmJmcS14NEctZVpucGQweGhubFF1QU8xb243T1ZIUFNmVDkzSVNSekdfZm9YeWdBZVNxS2hFMWdJcWh2S18wbFdLQVRrNTRyV3R4SzZ6R3VUaGNPelBFMHJJRmRHSjZOMFVnNGo1aTM3bHVNM09QY3htOUYtRWpGWnV4dVFvSHdNemE0MWRuSHF0eDAxVEHSAcYBQVVfeXFMUDFYd2p6M0NuTlhkVnp0TTB3TThlYVRkUl90SGdwMlNLRjV0aS1NcHBKTzhpSDNHZ3dKOVlteV9kbEFqLUZqWlFmU0F2eUZGY2V0T1JhZXVQQjV1ai1oUVBYS3dlQTdWa1RHM0lYRVBBWm05UlpxSGFWNDQ2T0V6WXVRRkNtU0FYSXVDcmJkM3JWLWw4aHFPcFZyd0tlaExxcUhSbF93NWJ3S3U3Q1VVRzNfNEF3dUo5UGVKaFpsbUhDUzVzb3p3?oc=5",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Первый технический",
-      "regions": [],
-      "summary": "«Белый список» сайтов в России сделают понятнее: Минцифры совершенствует правила Первый технический"
-    },
-    {
-      "title": "Минцифры введёт единые правила включения сайтов в белые списки: сейчас компании не понимают, как туда попасть - iPhones.ru",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdl9wYnVxbG5aOTQxQzhpcS1UTy1Ha200eVNJS2lldC0zYjQ1N2FJSTNIejQzaHVIMVpHUXVlNDZaNnd6UzVpYk1jMVQzRXRsWFpkVWVRRzRtQWZtQTZUNGZSdDdXS3poMmFSNHpTRG1SSjFRWUdOUHBnay1KWTk2UFlqZW5HcDZvYll5Rk9BTTNGd2dZSi1JQng1d0lxeG5MM0ZmSU1GSk5XSURSR3FmVmt1UmZvNmZncDVVUEdoNHYzdm1QcWlQLTY0NGNObHk1V0g3SHl6UlduZw?oc=5",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "iPhones.ru",
-      "regions": [],
-      "summary": "Минцифры введёт единые правила включения сайтов в белые списки: сейчас компании не понимают, как туда попасть iPhones.ru"
-    },
-    {
-      "title": "Минцифры разработает единые правила для включения сайтов в «белый список - Код.ру",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03bjB0NTJVUF8yMlg2aGM5VHZIT2RoazYtR2hKUVg5RzhZT3lRS2l3dHFnZVA4aHE4MVNHbUJrNVZNRlZTTzlXT1V4TFNnQWk2djlmMzloZW9qWWFLQk5jak5B0gFnQVVfeXFMTUIzaFMzRk1aalVIQkdIZVVVcFdUNE9DWWlUSjdoMy0tbVBsMTg5emVQVk5RY0dEUkgzTXhtZ1FzeTVEUG1SdnJ2ZzhtQkFVT1kxWHpZS0N2R2tvU0dxZi1IVFVPcXk5aw?oc=5",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Код.ру",
-      "regions": [],
-      "summary": "Минцифры разработает единые правила для включения сайтов в «белый список Код.ру"
     }
   ]
 }
