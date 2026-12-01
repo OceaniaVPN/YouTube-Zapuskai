@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:56:21+00:00",
+  "updatedAt": "2026-12-01T13:48:41+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -672,7 +672,7 @@
     {
       "title": "Более 900 интернет-ресурсов в России включены в \"белые списки\" - https://saomos.news/",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFpYV1QzMW5vOFY0cGd0VUFzRUtNWkdwakJOY2dtMDBSeHU1RzEyZHFPUXBGT1dzRi1HN3Q2OUt3RnhWYjlTNXNpbnJTQ2NzUTk4UkljZjgzSTJ6SjYtcGtZN0x2NVBLdW1PczdmVGdKUzRWend5MmxHelUzZVUyOHM1bFZjS0lqejhyN2x1SnlMcW10VWZkN0Z6WGw?oc=5",
-      "date": "Thu, 12 Nov 2026 10:02:08 GMT",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
       "source": "https://saomos.news/",
       "regions": [],
       "summary": "Более 900 интернет-ресурсов в России включены в \"белые списки\" https://saomos.news/"
@@ -1096,14 +1096,6 @@
       "summary": "Жители Московской области пожаловались, что провайдеры ввели «белый список» на домашнем интернете. Эксперты посчитали, что речь о мобильном интернете Meduza"
     },
     {
-      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
-      "date": "Mon, 31 Aug 2026 14:04:46 GMT",
-      "source": "Вёрстка",
-      "regions": [],
-      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
-    },
-    {
       "title": "Казино и VPN пробрались в белый список: Минцифры требует «расселить» разрешённые сайты - SecurityLab.ru",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nc2lueFVuRlVQRExpcnk5dXQ2bFc3M0NrbXU0OEVzM21RNmVJNE9QU3JWa3FFcVZobGVEZ1h0MVpWeVM5SnEwYkhBMzdQM3djTmdIaA?oc=5",
       "date": "Mon, 31 Aug 2026 07:00:00 GMT",
@@ -1142,6 +1134,14 @@
       "source": "Anti-Malware.ru",
       "regions": [],
       "summary": "Минцифры хочет изолировать IP-адреса сайтов из белого списка Anti-Malware.ru"
+    },
+    {
+      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
+      "date": "Mon, 30 Nov 2026 16:38:29 GMT",
+      "source": "Вёрстка",
+      "regions": [],
+      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
     },
     {
       "title": "РСХБ включен в \"белый список\" интернет-сервисов - Интерфакс",
