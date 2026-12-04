@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:36:36+00:00",
+  "updatedAt": "2026-12-04T08:54:18+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -964,6 +964,14 @@
       "summary": "В Петербург пришли \"белые списки\": что происходит с интернетом в городе RTVI"
     },
     {
+      "title": "Минцифры: «Белый список» используется только при ограничении мобильного интернета - НИА-Красноярск",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaTDRsdDhGbDl3dlVxWk1KS2ZFdG1rU3FpSEh1aVcxRVQtbkl1OFJsYVQ2YkRKNzN4R3BEakxQYzY0VFJITF9yZ3dEejdEaE83Y1F3?oc=5",
+      "date": "Sun, 22 Mar 2026 07:00:00 GMT",
+      "source": "НИА-Красноярск",
+      "regions": [],
+      "summary": "Минцифры: «Белый список» используется только при ограничении мобильного интернета НИА-Красноярск"
+    },
+    {
       "title": "В Архангельской области и Коми ввели белые списки для мобильного интернета - Techora.ru",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vQjBQVXQxa2h1RmdBZG1TRmlOZ2wwRjFSTnBZZklVeTU4eG4waG94Mm5MbU0wYmFBekU5SUJQTjFRVTlQX2RNb0hGaEFvZ04xS0M2Q1Bfc1lGelZhc19KV1RjVllEVVlhZ3JtUTlwcWFfNmlLdWVXRTlHRQ?oc=5",
       "date": "Sun, 02 Aug 2026 07:00:00 GMT",
@@ -1214,12 +1222,12 @@
       "summary": "В Москве с 27 по 29 октября ограничат мобильную связь: работать будет белый список iPhones.ru"
     },
     {
-      "title": "«Белый список» при отключении интернета: какие сервисы будут работать на RB.RU - rb.ru",
+      "title": "«Белый список» при отключении интернета: какие сервисы будут работать - RB.ru",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmRFc19Kd0lLY2dSeld4Ylo1dDNhUUk4LXZwbVpmcDZZTXJvbEM3X2hQTlJzLVByRUpRd3JxT3NBbTdvMzBZVG5vdE1JSkpPUTdBUHFDdl8zVzE1dkRqT242MnEzNFdWM2lzVTByc2t5a210ejJGSnFYcm4xbE5RdlphbGg0U2cwdmV5WVd6UnZsa1pa?oc=5",
       "date": "Mon, 24 Nov 2025 08:00:00 GMT",
-      "source": "rb.ru",
+      "source": "RB.ru",
       "regions": [],
-      "summary": "«Белый список» при отключении интернета: какие сервисы будут работать на RB.RU rb.ru"
+      "summary": "«Белый список» при отключении интернета: какие сервисы будут работать RB.ru"
     },
     {
       "title": "«Белый список» не спас, домашний Wi-Fi тоже подводит. Москва и Петербург столкнулись с перебоями связи - SecurityLab.ru",
@@ -1273,14 +1281,6 @@
         "Краснодарский край"
       ],
       "summary": "«Белый список»: какие сайты и приложения работают без мобильного интернета Кубань 24"
-    },
-    {
-      "title": "Жизнь без мобильного интернета продолжается: работает ли «белый список» и полезны ли бесплатные Wi-Fi-точки в Ижевске? - Izhlife",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaUlXZjJVYm9xM2VRWk5vY0ozdGFDUlcxZm4tRVRlcnVlVmxNU3k5QjU4bFFock03TlF6MUx0OVdpNHY1NHFJbE9HeUtsZTRfLWN6Z3Nfcjc4VmdmWnFHQXd6RmlsR3pFLVU5NElMMDlENVFqUDMxcXROVzQ4cmx2U1JYSDA4VGo0aHBJWlBfY1hFWlg1SlYydjdqMHE2dE03SjBxTG5Wb3QtZWNCMHdRNlNNakxkU1NDVHk3ZEFMcV9BRnFTOFZsMFo0bEs?oc=5",
-      "date": "Mon, 15 Dec 2025 08:00:00 GMT",
-      "source": "Izhlife",
-      "regions": [],
-      "summary": "Жизнь без мобильного интернета продолжается: работает ли «белый список» и полезны ли бесплатные Wi-Fi-точки в Ижевске? Izhlife"
     }
   ]
 }
