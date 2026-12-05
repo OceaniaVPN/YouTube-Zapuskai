@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:42:39+00:00",
+  "updatedAt": "2026-12-05T00:33:54+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -904,14 +904,6 @@
       "summary": "Белые списки. В Оренбурге сбоит мобильный интернет Оренбург Медиа"
     },
     {
-      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
-      "date": "Thu, 03 Dec 2026 16:35:20 GMT",
-      "source": "Вёрстка",
-      "regions": [],
-      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
-    },
-    {
       "title": "Россельхозбанк усиливает устойчивость сервисов, переходя на проводной интернет и белые списки - InvestFuture",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM2h0Q3EzNHM3Z1JMQlY2NW14UmxLdjJVdVpMZEV6Z0JqX09PeHZTd1h3MmphRHpEakthOVRkNTZ6bG82TWltYzhtSlc2WWNKaEUtaEFTM2h2R3I4aVJ6Rnk5ZEJTa2YzZm9vSmZFU2NkUXI4NmVTQmc1UHh0TUhkVFRYRXU0bmZFUlZUNy16S0ZPQXVkMkhMMm01dlhDYm43X1VBU2FjLTRPSE9EeERSOWJXSkdZRGpsVDE3RnR4VG4tZF9kTUs5dmxYczlhWWNtamJFUw?oc=5",
       "date": "Thu, 02 Jul 2026 07:00:00 GMT",
@@ -1038,7 +1030,7 @@
     {
       "title": "«Только белые списки». Петербург снова без стабильного интернета - ФОНТАНКА.ру",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmd2RFNXNxazFZdWJtSzBvajh5UW5hUk9ma2xKczRIZU5LXzVoZS1fclJxSnNlZUM5OUd2SXlOTXA0RjVLTWozLWdYenFER2VUeEwwMnM4cw?oc=5",
-      "date": "Sat, 21 Nov 2026 07:40:00 GMT",
+      "date": "Sat, 21 Nov 2026 08:00:00 GMT",
       "source": "ФОНТАНКА.ру",
       "regions": [
         "Санкт-Петербург"
@@ -1281,6 +1273,14 @@
       "source": "Псковская правда",
       "regions": [],
       "summary": "Минцифры РФ: «Белый список» используется только при ограничении мобильного интернет Псковская правда"
+    },
+    {
+      "title": "«Белые списки» и бизнес: как ограничения мобильного интернета меняют связь, платежи и логистику - Телеспутник",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUxaSFhiRXBhZlh1QXNrUkxsdGF2YzlNYkIyanlRTWUxdHhHN3JpYWZlVkJZemd1bXRXVVNENzZON0Z6ZHlZZE43Qnk3Z3Z2SzFfb09IN19MWl9RcnNFZm5PWk5meEFKRGJrWDFRSUpwUUdBVnJ3REpXTmNaTlFXbmRZb1JyVjJzbWZQalBIQUo5NHJwamFzbm5oR1ctQlY1TWZKRzA2Q2RJQi1hLTBwSVVITkEzdEJjRW5pODlfeTBZa3VJTzR4X1BZZzdyWTJxd0pRYg?oc=5",
+      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "source": "Телеспутник",
+      "regions": [],
+      "summary": "«Белые списки» и бизнес: как ограничения мобильного интернета меняют связь, платежи и логистику Телеспутник"
     }
   ]
 }
