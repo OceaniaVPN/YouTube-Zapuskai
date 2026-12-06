@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:06:22+00:00",
+  "updatedAt": "2026-12-06T22:38:29+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -162,12 +162,12 @@
       "summary": "Белый список сайтов: зачем нужен и какие сайты входят ДОМ.РФ"
     },
     {
-      "title": "Более 60% мобильных интернет-сессий в России проходят через «белые списки» - rb.ru",
+      "title": "Более 60% мобильных интернет-сессий в России проходят через «белые списки» - RB.RU",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPek1BYUFHQ2Z4dW83UURlZUIwLVRGUFpIZkNhbG5ZLXZERkJoaHR6aFJ4QUs5WGFHWmdMUllndVYxREFtdDRMa2hhQXJTeUF5eEhjWm9Cdm10U2dlSWYxRVdvUV9HbGEta2NzcjR3WW5NUGY5VVluZ2p0aEtzR3h6U1E4blNhdzRtRm9UM3lHQzRRUlZod0JSc1dKZFBON1dvVWZyZ25kZGRuWVJOMjFCdGpPY2JZcUc5djlMR1lDT0xpMzNhSkRhZ2FIS3I?oc=5",
       "date": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "source": "rb.ru",
+      "source": "RB.RU",
       "regions": [],
-      "summary": "Более 60% мобильных интернет-сессий в России проходят через «белые списки» rb.ru"
+      "summary": "Более 60% мобильных интернет-сессий в России проходят через «белые списки» RB.RU"
     },
     {
       "title": "Мобильный интернет в России сжался до «белого списка» — и операторы уже переписывают тарифы - SecurityLab.ru",
@@ -758,14 +758,6 @@
       "summary": "Белый список на время отключений интернета почти упёрся в предел: в нём 900 сервисов recomixtech.com"
     },
     {
-      "title": "Минцифры включило в «белые списки» уже 900 ресурсов - Xakep.ru",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BVF80aXFXSHUtLTM1dHFXd1RDY1dHejc3YWZnY1FJbjR2Mi0zS0pZaG5aQUVTVzRxZHJvZ0QwOWxENER5WVk0RXRwV1dCTnFLcFhOZg?oc=5",
-      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "Xakep.ru",
-      "regions": [],
-      "summary": "Минцифры включило в «белые списки» уже 900 ресурсов Xakep.ru"
-    },
-    {
       "title": "Глава Миницифры Максут Шадаев заявил о приближении белого списка сайтов к техническому пределу - newizv.ru",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDVuQm9lQ19yQk1hMFNEU1kyV1R4bFByZTBnOE4wa0ZQb1AzZWNrN0V5MmJZRzg2c0RmVk1RU2NTWC1MR2RXYnIzcFlKZkR1QTB2eXZIeTVDWHJhRnk4MWhWWUFvY0lSQ1RCejdSd0w5SHJNck1aUFZSTGpONFZFTU1pc01STnNmc1JWYmlQZ0Nhejg0QkJPeWthVXowMzRhVVd4Y2pVeUh6cTgyVFlPZFhSLU14UDM3YWpzSEExZ2o?oc=5",
       "date": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -1146,6 +1138,14 @@
       "source": "Meduza",
       "regions": [],
       "summary": "Жители Московской области пожаловались, что провайдеры ввели «белый список» на домашнем интернете. Эксперты посчитали, что речь о мобильном интернете Meduza"
+    },
+    {
+      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
+      "date": "Mon, 31 Aug 2026 14:04:46 GMT",
+      "source": "Вёрстка",
+      "regions": [],
+      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
     },
     {
       "title": "Казино и VPN пробрались в белый список: Минцифры требует «расселить» разрешённые сайты - SecurityLab.ru",

@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "lastAttemptAt": "2026-12-06T15:06:22+00:00",
-  "lastSuccessAt": "2026-12-06T15:06:22+00:00",
+  "lastAttemptAt": "2026-12-06T22:38:29+00:00",
+  "lastSuccessAt": "2026-12-06T22:38:29+00:00",
   "error": null,
   "details": [],
   "successfulFeeds": 7,
   "totalFeeds": 7,
-  "reportsFound": 91,
+  "reportsFound": 83,
   "shutdownApiOk": true,
-  "shutdownApiUpdatedAt": "2026-12-06T18:02:00+03:00",
+  "shutdownApiUpdatedAt": "2026-12-07T01:32:00+03:00",
   "shutdownApiRegionsWithSignals": 0,
   "attribution": "shutdown.fyi / Монитор Рунета — На связи",
   "shutdownApiRegionsTotal": 85,
@@ -19,7 +19,7 @@
   "monitorRunetRegionsWithWhitelist": 70,
   "monitorRunetRegionsConfirmedNoRestriction": 0,
   "taucloudOk": true,
-  "taucloudCheckedAt": "2026-12-06T15:02+00:00",
+  "taucloudCheckedAt": "2026-12-06T22:37+00:00",
   "taucloudMeasuredDistricts": 10,
   "taucloudRegionsMapped": 67
 }
