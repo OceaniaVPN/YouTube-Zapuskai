@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:46:25+00:00",
+  "updatedAt": "2026-12-06T05:26:50+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -134,6 +134,14 @@
       "source": "Панорама ПРО",
       "regions": [],
       "summary": "«Белый список» сайтов, которые функционируют при ограничении мобильного интернета Панорама ПРО"
+    },
+    {
+      "title": "Белые списки сайтов - PPT.ru",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uNFJ5SFFITnFwWi1nakVjSDFSQklkRWpRNGpQUXlZeDhWRUduNGp6VXRvLWl4RVo1b2M2blBMdk1pbkY0SnljdFpwZTJSSDhFekZkb3ZobU56NkduZW03aE9mb0vSAWpBVV95cUxNTkg2TXBwYTNsa0xlTjA3N2lYVFdXcDVLOFJLOWNXLWk5UmtEOXFHanE2QTNsVUVBb3V2eHloNUk3amc4YWQ3REpkZTN6VDdJYW9wYVlBa2pGcm1IRWNkZHJhdjZWVk5fckpR?oc=5",
+      "date": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "source": "PPT.ru",
+      "regions": [],
+      "summary": "Белые списки сайтов PPT.ru"
     },
     {
       "title": "Власти раскрыли «белый список» Кузбасса: какие сервисы будут открываться при ограничении мобильного интернета - NGS42.RU",
@@ -1273,14 +1281,6 @@
       "source": "Псковская правда",
       "regions": [],
       "summary": "Минцифры РФ: «Белый список» используется только при ограничении мобильного интернет Псковская правда"
-    },
-    {
-      "title": "«Белые списки» и бизнес: как ограничения мобильного интернета меняют связь, платежи и логистику - Телеспутник",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUxaSFhiRXBhZlh1QXNrUkxsdGF2YzlNYkIyanlRTWUxdHhHN3JpYWZlVkJZemd1bXRXVVNENzZON0Z6ZHlZZE43Qnk3Z3Z2SzFfb09IN19MWl9RcnNFZm5PWk5meEFKRGJrWDFRSUpwUUdBVnJ3REpXTmNaTlFXbmRZb1JyVjJzbWZQalBIQUo5NHJwamFzbm5oR1ctQlY1TWZKRzA2Q2RJQi1hLTBwSVVITkEzdEJjRW5pODlfeTBZa3VJTzR4X1BZZzdyWTJxd0pRYg?oc=5",
-      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
-      "source": "Телеспутник",
-      "regions": [],
-      "summary": "«Белые списки» и бизнес: как ограничения мобильного интернета меняют связь, платежи и логистику Телеспутник"
     }
   ]
 }
