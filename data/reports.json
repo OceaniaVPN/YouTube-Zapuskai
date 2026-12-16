@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:47:13+00:00",
+  "updatedAt": "2026-12-16T23:45:33+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -100,6 +100,14 @@
       "source": "Neva.Today",
       "regions": [],
       "summary": "ПСК попала в «белый список» Минцифры РФ Neva.Today"
+    },
+    {
+      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
+      "date": "Wed, 16 Dec 2026 19:21:19 GMT",
+      "source": "Вёрстка",
+      "regions": [],
+      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
     },
     {
       "title": "Какие сайты и сервисы входят в белый список Минцифры: актуальная информация - Код.ру",
@@ -406,12 +414,14 @@
       "summary": "Белый список сервисов 2026: что работает при отключении мобильного интернета и как это устроено Life.ru"
     },
     {
-      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
-      "date": "Tue, 15 Dec 2026 14:25:53 GMT",
-      "source": "Вёрстка",
-      "regions": [],
-      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
+      "title": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики - GoHa.Ru",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHhDQWtOLTBRNDlnVDNwcDVBS3pHdVNYTmY1RjhudWJqNmxKcGNWb2pQVmw4bTViTU1RMzU0aDhfVFRLZHIzVHpiVUtfX1pZUXJySkNSNFpfMm11UU80amhla3dlMmJRbVJLWmt6T3Z3bFo4RW5uNlZNakVmSVFuWDhmamxuTHlnU1NidnpyNTFBS1NQcDUwLWxXZ0N1YTNXTDVVZXRmQmFNa2FOME9teWlrb2lpUU9xT1JPS1JWcTQ0UHJ4dUh6WG10OFdOcWdRUjVVRjNfSXVFSURtRHBBMndJRjQxRkdMcW4tXzJSWHRqYUpkRURr?oc=5",
+      "date": "Tue, 15 Dec 2026 22:05:21 GMT",
+      "source": "GoHa.Ru",
+      "regions": [
+        "Республика Тыва"
+      ],
+      "summary": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики GoHa.Ru"
     },
     {
       "title": "Обзор платформы | Получение сведений, необходимых для включения ресурса в белый список Минцифры - Yandex Cloud",
@@ -1270,14 +1280,6 @@
         "Москва"
       ],
       "summary": "В Москве с 27 по 29 октября ограничат мобильную связь: работать будет белый список iPhones.ru"
-    },
-    {
-      "title": "«Белый список» при отключении интернета: какие сервисы будут работать - RB.ru",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmRFc19Kd0lLY2dSeld4Ylo1dDNhUUk4LXZwbVpmcDZZTXJvbEM3X2hQTlJzLVByRUpRd3JxT3NBbTdvMzBZVG5vdE1JSkpPUTdBUHFDdl8zVzE1dkRqT242MnEzNFdWM2lzVTByc2t5a210ejJGSnFYcm4xbE5RdlphbGg0U2cwdmV5WVd6UnZsa1pa?oc=5",
-      "date": "Mon, 24 Nov 2025 08:00:00 GMT",
-      "source": "RB.ru",
-      "regions": [],
-      "summary": "«Белый список» при отключении интернета: какие сервисы будут работать RB.ru"
     }
   ]
 }
