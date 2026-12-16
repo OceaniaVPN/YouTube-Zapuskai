@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:14:35+00:00",
+  "updatedAt": "2026-12-16T06:18:11+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -134,6 +134,24 @@
       "source": "Панорама ПРО",
       "regions": [],
       "summary": "«Белый список» сайтов, которые функционируют при ограничении мобильного интернета Панорама ПРО"
+    },
+    {
+      "title": "Брянцам обеспечат доступ к прямой линии Путина через «белые списки» - Брянская Губерния",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBteG43QXRXNFE2d3BIcEtHNHA3SVVZRFVXMWFqZFBpSE1WVUJkaFBTU3g1TW5pR2lVcjhTU3lNSDU0djFiUjhUbV9ab2ZOR1k?oc=5",
+      "date": "Wed, 09 Dec 2026 05:54:21 GMT",
+      "source": "Брянская Губерния",
+      "regions": [],
+      "summary": "Брянцам обеспечат доступ к прямой линии Путина через «белые списки» Брянская Губерния"
+    },
+    {
+      "title": "Пермский край: «белые списки» интернета без опасности — жители ждут ответа - Techora.ru",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXotbWFFTW9zYi1MQU91Nkx5bzNaZnZ6YllTd25OTjNndzNLZkdDQ0V5VnZGcnVOcEpGaGVXWGNGM0xISVhiV251UEpicTNLYlBtMzRNTktOTElxNVk0ckN4RzYtOS0teVBNb0hPUXVoZk4ycXlNUURtaDZPQ0FQNQ?oc=5",
+      "date": "Wed, 09 Dec 2026 02:49:14 GMT",
+      "source": "Techora.ru",
+      "regions": [
+        "Пермский край"
+      ],
+      "summary": "Пермский край: «белые списки» интернета без опасности — жители ждут ответа Techora.ru"
     },
     {
       "title": "Белые списки сайтов - PPT.ru",
@@ -380,6 +398,14 @@
       "summary": "Белый список сервисов 2026: что работает при отключении мобильного интернета и как это устроено Life.ru"
     },
     {
+      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
+      "date": "Tue, 15 Dec 2026 14:25:53 GMT",
+      "source": "Вёрстка",
+      "regions": [],
+      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
+    },
+    {
       "title": "Обзор платформы | Получение сведений, необходимых для включения ресурса в белый список Минцифры - Yandex Cloud",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLVpMTXQyS1NKd2t1cW1fN3g1QzdGQ3ZJSVh5SG12R3Fsd05LR3dQdkdtYjg5bldOSlNwM3p2a005XzFOWm1IZVJxaXNtREhmS1JiemFVQlF4RndOVERCQ29GMzlzYkFlTXB4Y3RzaVFVdEZ2dkdtdW5NU3dvNDk1V29B?oc=5",
       "date": "Tue, 13 Oct 2026 07:00:00 GMT",
@@ -518,12 +544,12 @@
       "summary": "Первый день без интернета. Минцифры согласовывает «белый список» для Москвы ФОНТАНКА.ру"
     },
     {
-      "title": "Источник о перебоях с мобильным интернетом: теоретически должны работать «белые списки - Новый Калининград.Ru Новости Калининграда",
+      "title": "Источник о перебоях с мобильным интернетом: теоретически должны работать «белые списки - Новый Калининград",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbUxWM3hpeVBXX0JoWjdBLTlrMGlKNzFURXZSdnZxQnM2WFhacm9wR2JBRS0yQXowZnVrNWZxMGx5cExOYlo5NS1oTEp5V1UyQVN1cWJIWG1sWGt3YVllXzdQZUdxYkkwWnk4ckRkdVZTSUFURGw4RWtXTEpNZ2JIX0ZTS1JrVi1VSEFpWWktRkJhd3N2d2JOV1BudHVWRXpRMTlwQVZndVk5UnpwTDRUeWJyVXRwYUVQaG1CYnZCOVRvTEhleHl1dF9nT3NFNjF5UXRFWGhtOElBTFlIWi1nVGtma1dLZi1W?oc=5",
       "date": "Tue, 05 May 2026 07:00:00 GMT",
-      "source": "Новый Калининград.Ru Новости Калининграда",
+      "source": "Новый Калининград",
       "regions": [],
-      "summary": "Источник о перебоях с мобильным интернетом: теоретически должны работать «белые списки Новый Калининград.Ru Новости Калининграда"
+      "summary": "Источник о перебоях с мобильным интернетом: теоретически должны работать «белые списки Новый Калининград"
     },
     {
       "title": "«Не просто перечень сайтов, а часть режима ограничений». Почему на белый список нужно разрешение и могут ли его не включить - ФОНТАНКА.ру",
@@ -614,14 +640,14 @@
       "summary": "Перебои с интернетом. В Оренбурге действуют “белые списки” Оренбург Медиа"
     },
     {
-      "title": "Где найти интернет в Петербурге: схема бесплатного Wi Fi и самый свежий «белый список» - Телеканал 78",
+      "title": "Где найти интернет в Петербурге: схема бесплатного Wi Fi и самый свежий «белый список» - 78.ru",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmtIU0hzY25yTnpkT0pWUTlhYS1OMlhPMXJNYklRTngyTzcwMkZxTUlHWThXUlhCUjRRV1FoSXJianpsUklRTFVQQzZvZWxMbmQwYXcxUGRnVklVNFl1Q3AyUElHcTEyYURWRjliTndnbFRBVjFWY1lyWVdDUVZYdldHaGJHTXIzcFR0VEozWUJ3eEFEVUNzaTdjdUdXRTFSU09uRWlmYUFKb0FJR1FhUXFR0gG3AUFVX3lxTE9Zdlo1Y3pqWUFuQXUwU0ZRWGUtNGxMbTZpR1NhaFlIRGhSRlhGTDFlYnF2LTF2bFZBYi1UMDgwSzRRcmlLb3ZlVWRLWXVHSzlabEoxb1pPUy1IbGtrZUJLWXdWcFE2Y3RTWEZXY2xTRGNJcU8ya2FUVTFSVWhDcXBKWVN5eXI1dHRlRWROQnEySHdVS1BDenhSM0dkLUVlRG5HQ3k4NmVxRUtETWg2TDlxclBpNE9qSQ?oc=5",
       "date": "Thu, 26 Mar 2026 07:00:00 GMT",
-      "source": "Телеканал 78",
+      "source": "78.ru",
       "regions": [
         "Санкт-Петербург"
       ],
-      "summary": "Где найти интернет в Петербурге: схема бесплатного Wi Fi и самый свежий «белый список» Телеканал 78"
+      "summary": "Где найти интернет в Петербурге: схема бесплатного Wi Fi и самый свежий «белый список» 78.ru"
     },
     {
       "title": "25 июня в Москве отключат мобильный интернет: работать будут только «белые списки» - Men Today",
@@ -710,12 +736,12 @@
       "summary": "Минцифры предупредило о приближении к лимиту белого списка из 900 сайтов и сервисов TKS.RU"
     },
     {
-      "title": "Минцифры предупредило о скором достижении лимита «белого списка» сайтов - rb.ru",
+      "title": "Минцифры предупредило о скором достижении лимита «белого списка» сайтов - RB.RU",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS0Z5XzhYeDRIRTYxX2pUYXNodF9nYjZSendrU3psWjA5WGNCd2wxUXJQQzFuQUk4dGZKNzhfODdmSjYxOG5jeEIydDJvdHFTSll0VzU1MFVJbldlU2I0bGVlWnU3dnpvazN5SnpYX2tQcWhlbXFJOW0zNVp6Q0hsVGJrUGpuVEdkVE01T0N0RVF3eVl2TXdXY0MyVDNhNUJxeUt4Ukp4V3RIZWF5VkpNUjRVbkVsYWk1dTktM2JBTjk1OFRa?oc=5",
       "date": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "rb.ru",
+      "source": "RB.RU",
       "regions": [],
-      "summary": "Минцифры предупредило о скором достижении лимита «белого списка» сайтов rb.ru"
+      "summary": "Минцифры предупредило о скором достижении лимита «белого списка» сайтов RB.RU"
     },
     {
       "title": "Максут Шадаев: «белый список» не может быть бесконечным - Эксперт",
@@ -782,6 +808,14 @@
         "Москва"
       ],
       "summary": "«Отключения станут нормой»: почему в Москве не работает белый список сервисов RTVI"
+    },
+    {
+      "title": "Путина спросили про «белые списки». Он пообещал доработать механизм отключения интернета - ФОНТАНКА.ру",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xbnJ4cGFGSkRhRTB5eklJc2RHc2Y4M3Z3cENqNV9fRW9mdEoxOXR1TmJkRWtVLW84SlRXVTFTYVNKVEdqWnNjaWhBaVdoS0RIWC1aQ2JUVQ?oc=5",
+      "date": "Thu, 10 Dec 2026 12:44:32 GMT",
+      "source": "ФОНТАНКА.ру",
+      "regions": [],
+      "summary": "Путина спросили про «белые списки». Он пообещал доработать механизм отключения интернета ФОНТАНКА.ру"
     },
     {
       "title": "Тюменские ресурсы добавили в \"белый список\" мобильного интернета - Интерфакс Россия",
@@ -972,16 +1006,6 @@
       "summary": "Минцифры: «Белый список» используется только при ограничении мобильного интернета НИА-Красноярск"
     },
     {
-      "title": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики - GoHa.Ru",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHhDQWtOLTBRNDlnVDNwcDVBS3pHdVNYTmY1RjhudWJqNmxKcGNWb2pQVmw4bTViTU1RMzU0aDhfVFRLZHIzVHpiVUtfX1pZUXJySkNSNFpfMm11UU80amhla3dlMmJRbVJLWmt6T3Z3bFo4RW5uNlZNakVmSVFuWDhmamxuTHlnU1NidnpyNTFBS1NQcDUwLWxXZ0N1YTNXTDVVZXRmQmFNa2FOME9teWlrb2lpUU9xT1JPS1JWcTQ0UHJ4dUh6WG10OFdOcWdRUjVVRjNfSXVFSURtRHBBMndJRjQxRkdMcW4tXzJSWHRqYUpkRURr?oc=5",
-      "date": "Sun, 06 Dec 2026 15:33:22 GMT",
-      "source": "GoHa.Ru",
-      "regions": [
-        "Республика Тыва"
-      ],
-      "summary": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики GoHa.Ru"
-    },
-    {
       "title": "В Архангельской области и Коми ввели белые списки для мобильного интернета - Techora.ru",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vQjBQVXQxa2h1RmdBZG1TRmlOZ2wwRjFSTnBZZklVeTU4eG4waG94Mm5MbU0wYmFBekU5SUJQTjFRVTlQX2RNb0hGaEFvZ04xS0M2Q1Bfc1lGelZhc19KV1RjVllEVVlhZ3JtUTlwcWFfNmlLdWVXRTlHRQ?oc=5",
       "date": "Sun, 02 Aug 2026 07:00:00 GMT",
@@ -1124,6 +1148,14 @@
       "summary": "Опубликован «белый список» сайтов, которые будут работать при отключении мобильного интернета Sostav.ru"
     },
     {
+      "title": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта - Хабр",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ud1NXSThZLWhUWnhPdHJRcGhCSGZ1WTItSVp4UnFtX2ZMeWZURTFmTkdCcEVhZVZ0OGxTelRlNmtqMFdVRFBueUYxdl9kcjVMVjlwRnpMYnU5OTRRUk1RMzg2NXE3U2vSAVhBVV95cUxOcnVheEF6Z3QyaS1saHp2UFVjb2JIUFM5VmxzX3NzVjBZRU5UWUxpcGVIeU81WktGNFc0TFdLdVluemhPcndyOG5seER0RkNNSmdWclNIbmcz?oc=5",
+      "date": "Sat, 12 Dec 2026 16:51:39 GMT",
+      "source": "Хабр",
+      "regions": [],
+      "summary": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта Хабр"
+    },
+    {
       "title": "Белый список для мобильного интернета: какими ресурсами можно будет пользоваться - udm-info.ru",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbm81ZXphVFBfUXAzOGVjUHBLTmMyNFN5OHE2V0o3MkNxcVBHeHFvM3NLaUdUeEd3TWFrQTZBT2JPU1ZmVExoeEczbU9JNS03SzluV0F6eUVDOXFxT2hBX3NYeXBLTERmQUJCSkRZSHFoNEstajhBYnIzRHBwTXlxMDg5SU1rWnRlSXB5aUVmYjFJeEJDcW9EMHUwMXdMMktrVm1qa1QydjRLNl9xX2VOWXE0RlVhRUlpSW4zaWJfc1Q?oc=5",
       "date": "Sat, 06 Sep 2025 07:00:00 GMT",
@@ -1138,6 +1170,14 @@
       "source": "Meduza",
       "regions": [],
       "summary": "Жители Московской области пожаловались, что провайдеры ввели «белый список» на домашнем интернете. Эксперты посчитали, что речь о мобильном интернете Meduza"
+    },
+    {
+      "title": "Жители Подмосковья пожаловались на «белый список» на домашнем интернете - Газета «Совершенно Секретно",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN01BcDVIQnJwcTdldHBzUXM0YVVpSlBrb1JzZDVtV1NDNTNQUW1oeUhCRzNhRXFLU2oyRjg4N2JFWXpVMHpldngycENQSjNVNXNVUXp3RkR5NXZJaXBYdC1FZEZRcjlLbzZVenUyc0hOd1NScE44VVFHQlM4a2x6elVQUmxPaDRwdmFwRHEtYmpqZDY0QnV5VUVkX0VtVFh4NTNUS2dJOA?oc=5",
+      "date": "Sat, 02 May 2026 07:00:00 GMT",
+      "source": "Газета «Совершенно Секретно",
+      "regions": [],
+      "summary": "Жители Подмосковья пожаловались на «белый список» на домашнем интернете Газета «Совершенно Секретно"
     },
     {
       "title": "Казино и VPN пробрались в белый список: Минцифры требует «расселить» разрешённые сайты - SecurityLab.ru",
@@ -1180,6 +1220,14 @@
       "summary": "Минцифры хочет изолировать IP-адреса сайтов из белого списка Anti-Malware.ru"
     },
     {
+      "title": "РСХБ включен в \"белый список\" сервисов - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xOXRuU0tHUkpRMGlLR2tpTnl1SDRwWjUtVFFGenJkQWpLZXl2aEstaUsyQ3FydlNBM1VncEp5S1dmcXBLRDVMRVloWDhEdXBTOXfSAUtBVV95cUxQRVBSN0ZZc3ZuWThLMlgzWWQ3NmlSQnVjTVVUSFl4YUlWdlFGeTdKVFdJU2llMWlEMGpVNVR1QlJoVHJIR1pLaTdyMEE?oc=5",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Интерфакс",
+      "regions": [],
+      "summary": "РСХБ включен в \"белый список\" сервисов Интерфакс"
+    },
+    {
       "title": "РСХБ включен в \"белый список\" интернет-сервисов - Интерфакс",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uUHpQd29HWVpCa0FqdmJ1eHZlVnByTUVsQmVzdlhEbmdZREZDaHV3bUVSaS1hcU9rbFc3MHFiR2tBLUpkVjlreUs3MNIBS0FVX3lxTE1uUHpQd29HWVpCa0FqdmJ1eHZlVnByTUVsQmVzdlhEbmdZREZDaHV3bUVSaS1hcU9rbFc3MHFiR2tBLUpkVjlreUs3MA?oc=5",
       "date": "Mon, 30 Nov 2026 06:22:00 GMT",
@@ -1194,14 +1242,6 @@
       "source": "Интерфакс",
       "regions": [],
       "summary": "РСХБ включен в \"белый список\" интернет-сервисов Интерфакс"
-    },
-    {
-      "title": "РСХБ включен в \"белый список\" сервисов - Интерфакс",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xOXRuU0tHUkpRMGlLR2tpTnl1SDRwWjUtVFFGenJkQWpLZXl2aEstaUsyQ3FydlNBM1VncEp5S1dmcXBLRDVMRVloWDhEdXBTOXfSAUtBVV95cUxQRVBSN0ZZc3ZuWThLMlgzWWQ3NmlSQnVjTVVUSFl4YUlWdlFGeTdKVFdJU2llMWlEMGpVNVR1QlJoVHJIR1pLaTdyMEE?oc=5",
-      "date": "Mon, 30 Nov 2026 06:08:00 GMT",
-      "source": "Интерфакс",
-      "regions": [],
-      "summary": "РСХБ включен в \"белый список\" сервисов Интерфакс"
     },
     {
       "title": "«Белые списки». В Оренбурге ограничили мобильный интернет - Оренбург Медиа",
@@ -1238,49 +1278,6 @@
       "source": "RB.ru",
       "regions": [],
       "summary": "«Белый список» при отключении интернета: какие сервисы будут работать RB.ru"
-    },
-    {
-      "title": "«Белый список» не спас, домашний Wi-Fi тоже подводит. Москва и Петербург столкнулись с перебоями связи - SecurityLab.ru",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uamY5c05rbzJJeHBieFlhT2hvOVljOTJWbUxPRS1kQlRHUXkzOXdUeXNvUUhkblQyUnl1SXo2eHlOM25kNnVqOEtwLWFjeXZTT2VVcw?oc=5",
-      "date": "Mon, 23 Nov 2026 10:24:16 GMT",
-      "source": "SecurityLab.ru",
-      "regions": [
-        "Москва",
-        "Санкт-Петербург"
-      ],
-      "summary": "«Белый список» не спас, домашний Wi-Fi тоже подводит. Москва и Петербург столкнулись с перебоями связи SecurityLab.ru"
-    },
-    {
-      "title": "Власти опровергли планы ввести в России «белые списки» для отключения домашнего интернета - CNews.ru",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44aG1QUEpCaVBQcGVJMi04Q053V3pWRTlnVk1sMnJnNG5EbGFmamxodGJHbzdTT3lubVhEaEdqcWlrNXJEZGEyOGM2LXBieExVUmNYRVZpVG9UOEJXUVFidlRETnhXMF9ZRjFCZ2YxSmFoMzhBTEVDNg?oc=5",
-      "date": "Mon, 23 Mar 2026 07:00:00 GMT",
-      "source": "CNews.ru",
-      "regions": [],
-      "summary": "Власти опровергли планы ввести в России «белые списки» для отключения домашнего интернета CNews.ru"
-    },
-    {
-      "title": "Минцифры: «Белый список» используется только при ограничении мобильного интернета - CNews.ru",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aRk1SU2V4UjR3cHE2cWhFcEh1TE9Ld1dxWUkxSndhZG9yeHRyYkRGMnVKbUVCcW82cXlTTFdidDhSUTRJVkp0SS1YWFhGQUZEWFNXTEVmN1hKT0lVVEVrOFRacVVsTXFhdGRUU3J3X3ZzZw?oc=5",
-      "date": "Mon, 23 Mar 2026 07:00:00 GMT",
-      "source": "CNews.ru",
-      "regions": [],
-      "summary": "Минцифры: «Белый список» используется только при ограничении мобильного интернета CNews.ru"
-    },
-    {
-      "title": "Минцифры РФ: «Белый список» используется только при ограничении мобильного интернет - Псковская правда",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2eGU4eU9LdWJBZUFlRVVhX1pwdHhoZVdBZXo0SVFwMmJCVG1vMkVoT2xRVGE4YlpGNGhPcmQ0d0liMVN1dm5POEZ3RjlQNEkxRVE?oc=5",
-      "date": "Mon, 23 Mar 2026 07:00:00 GMT",
-      "source": "Псковская правда",
-      "regions": [],
-      "summary": "Минцифры РФ: «Белый список» используется только при ограничении мобильного интернет Псковская правда"
-    },
-    {
-      "title": "В Госдуме допустили включение всех банков в белый список осенью - Forbes.ru",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNby1pOXZNNDRadWprU3VoY2FBdjdkckJOYW5XaGYtc2lMVXl2bU9HOXowV29iS2xTWDlxVEV3UFRBTjNSYU1fdWRzUFdZUnZFdjRUYl9oYWRsY3BYUGdLUWlCVEhtdnZrWmNCcUVyM2lFSGdVajNaMU01ckdELXVwOWx5XzNUNHhMMzZCcDQxUFdVV3VkUC1OalhzX3F3M0NJM3c?oc=5",
-      "date": "Mon, 15 Jun 2026 07:00:00 GMT",
-      "source": "Forbes.ru",
-      "regions": [],
-      "summary": "В Госдуме допустили включение всех банков в белый список осенью Forbes.ru"
     }
   ]
 }
