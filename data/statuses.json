@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-16T06:18:11+00:00",
+  "updatedAt": "2026-12-16T17:47:13+00:00",
   "regions": {
-    "москва": "possible",
+    "москва": "confirmed",
     "санкт-петербург": "confirmed",
-    "московская область": "possible",
+    "московская область": "confirmed",
     "ленинградская область": "confirmed",
     "республика татарстан": "confirmed",
     "республика башкортостан": "confirmed",
-    "краснодарский край": "possible",
+    "краснодарский край": "confirmed",
     "свердловская область": "possible",
-    "ростовская область": "possible",
+    "ростовская область": "confirmed",
     "челябинская область": "possible",
     "нижегородская область": "confirmed",
     "самарская область": "confirmed",
     "красноярский край": "possible",
     "новосибирская область": "possible",
-    "воронежская область": "possible",
-    "белгородская область": "possible",
-    "курская область": "possible",
-    "брянская область": "possible",
+    "воронежская область": "confirmed",
+    "белгородская область": "confirmed",
+    "курская область": "confirmed",
+    "брянская область": "confirmed",
     "пермский край": "confirmed",
-    "волгоградская область": "possible",
+    "волгоградская область": "confirmed",
     "саратовская область": "confirmed",
     "оренбургская область": "confirmed",
     "иркутская область": "possible",
@@ -31,18 +31,18 @@
     "ставропольский край": "confirmed",
     "республика дагестан": "confirmed",
     "чеченская республика": "confirmed",
-    "тульская область": "possible",
-    "калужская область": "possible",
-    "ярославская область": "possible",
-    "владимирская область": "possible",
-    "тверская область": "possible",
-    "смоленская область": "possible",
-    "рязанская область": "possible",
-    "липецкая область": "possible",
-    "тамбовская область": "possible",
-    "орловская область": "possible",
-    "ивановская область": "possible",
-    "костромская область": "possible",
+    "тульская область": "confirmed",
+    "калужская область": "confirmed",
+    "ярославская область": "confirmed",
+    "владимирская область": "confirmed",
+    "тверская область": "confirmed",
+    "смоленская область": "confirmed",
+    "рязанская область": "confirmed",
+    "липецкая область": "confirmed",
+    "тамбовская область": "confirmed",
+    "орловская область": "confirmed",
+    "ивановская область": "confirmed",
+    "костромская область": "confirmed",
     "пензенская область": "confirmed",
     "ульяновская область": "confirmed",
     "удмуртская республика": "confirmed",
@@ -53,13 +53,13 @@
     "архангельская область": "confirmed",
     "мурманская область": "confirmed",
     "республика карелия": "confirmed",
-    "республика коми": "confirmed",
     "новгородская область": "confirmed",
     "псковская область": "confirmed",
     "калининградская область": "possible",
     "курганская область": "possible",
     "ямало-ненецкий автономный округ": "possible",
     "томская область": "possible",
+    "республика хакасия": "possible",
     "республика тыва": "possible",
     "республика бурятия": "none",
     "забайкальский край": "none",
@@ -69,33 +69,663 @@
     "приморский край": "none",
     "сахалинская область": "none",
     "магаданская область": "none",
-    "республика калмыкия": "possible",
-    "астраханская область": "possible",
-    "карачаево-черкесская республика": "confirmed",
+    "камчатский край": "none",
+    "астраханская область": "confirmed",
+    "республика адыгея": "confirmed",
     "кабардино-балкарская республика": "confirmed",
-    "республика ингушетия": "possible",
-    "республика адыгея": "possible",
+    "республика калмыкия": "confirmed",
     "республика крым": "possible",
     "севастополь": "possible",
     "ханты-мансийский автономный округ": "possible",
     "республика алтай": "possible",
-    "республика хакасия": "possible",
     "еврейская автономная область": "none",
-    "камчатский край": "none",
     "чукотский автономный округ": "none"
   },
-  "monitorRunet": {},
+  "monitorRunet": {
+    "москва": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/moskva/"
+    },
+    "санкт-петербург": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/sankt-peterburg/"
+    },
+    "московская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/moskovskaya-oblast/"
+    },
+    "ленинградская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/leningradskaya-oblast/"
+    },
+    "республика татарстан": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/tatarstan/"
+    },
+    "республика башкортостан": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/bashkortostan/"
+    },
+    "краснодарский край": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/krasnodarskiy-kray/"
+    },
+    "свердловская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/sverdlovskaya-oblast/"
+    },
+    "ростовская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/rostovskaya-oblast/"
+    },
+    "челябинская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/chelyabinskaya-oblast/"
+    },
+    "нижегородская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/nizhegorodskaya-oblast/"
+    },
+    "самарская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/samarskaya-oblast/"
+    },
+    "красноярский край": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/krasnoyarskiy-kray/"
+    },
+    "новосибирская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/novosibirskaya-oblast/"
+    },
+    "воронежская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/voronezhskaya-oblast/"
+    },
+    "белгородская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/belgorodskaya-oblast/"
+    },
+    "курская область": {
+      "restrictionDays": 12,
+      "periodDays": 14,
+      "whitelistDays": 12,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kurskaya-oblast/"
+    },
+    "брянская область": {
+      "restrictionDays": 8,
+      "periodDays": 14,
+      "whitelistDays": 8,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/bryanskaya-oblast/"
+    },
+    "пермский край": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/permskiy-kray/"
+    },
+    "волгоградская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/volgogradskaya-oblast/"
+    },
+    "саратовская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/saratovskaya-oblast/"
+    },
+    "оренбургская область": {
+      "restrictionDays": 12,
+      "periodDays": 14,
+      "whitelistDays": 12,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/orenburgskaya-oblast/"
+    },
+    "иркутская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/irkutskaya-oblast/"
+    },
+    "кемеровская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kemerovskaya-oblast/"
+    },
+    "тюменская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/tyumenskaya-oblast/"
+    },
+    "омская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/omskaya-oblast/"
+    },
+    "алтайский край": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/altayskiy-kray/"
+    },
+    "ставропольский край": {
+      "restrictionDays": 12,
+      "periodDays": 14,
+      "whitelistDays": 12,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/stavropolskiy-kray/"
+    },
+    "республика дагестан": {
+      "restrictionDays": 6,
+      "periodDays": 14,
+      "whitelistDays": 6,
+      "lastNotedDay": "14 декабря",
+      "lastNotedDate": "2026-12-14",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/dagestan/"
+    },
+    "чеченская республика": {
+      "restrictionDays": 4,
+      "periodDays": 14,
+      "whitelistDays": 4,
+      "lastNotedDay": "13 декабря",
+      "lastNotedDate": "2026-12-13",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/chechnya/"
+    },
+    "тульская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/tulskaya-oblast/"
+    },
+    "калужская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kaluzhskaya-oblast/"
+    },
+    "ярославская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/yaroslavskaya-oblast/"
+    },
+    "владимирская область": {
+      "restrictionDays": 11,
+      "periodDays": 14,
+      "whitelistDays": 11,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/vladimirskaya-oblast/"
+    },
+    "тверская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/tverskaya-oblast/"
+    },
+    "смоленская область": {
+      "restrictionDays": 11,
+      "periodDays": 14,
+      "whitelistDays": 11,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/smolenskaya-oblast/"
+    },
+    "рязанская область": {
+      "restrictionDays": 8,
+      "periodDays": 14,
+      "whitelistDays": 8,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/ryazanskaya-oblast/"
+    },
+    "липецкая область": {
+      "restrictionDays": 10,
+      "periodDays": 14,
+      "whitelistDays": 10,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/lipetskaya-oblast/"
+    },
+    "тамбовская область": {
+      "restrictionDays": 9,
+      "periodDays": 14,
+      "whitelistDays": 9,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/tambovskaya-oblast/"
+    },
+    "орловская область": {
+      "restrictionDays": 13,
+      "periodDays": 14,
+      "whitelistDays": 13,
+      "lastNotedDay": "14 декабря",
+      "lastNotedDate": "2026-12-14",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/orlovskaya-oblast/"
+    },
+    "ивановская область": {
+      "restrictionDays": 13,
+      "periodDays": 14,
+      "whitelistDays": 13,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/ivanovskaya-oblast/"
+    },
+    "костромская область": {
+      "restrictionDays": 7,
+      "periodDays": 14,
+      "whitelistDays": 7,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kostromskaya-oblast/"
+    },
+    "пензенская область": {
+      "restrictionDays": 12,
+      "periodDays": 14,
+      "whitelistDays": 12,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/penzenskaya-oblast/"
+    },
+    "ульяновская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/ulyanovskaya-oblast/"
+    },
+    "удмуртская республика": {
+      "restrictionDays": 13,
+      "periodDays": 14,
+      "whitelistDays": 13,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/udmurtiya/"
+    },
+    "чувашская республика": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/chuvashiya/"
+    },
+    "республика марий эл": {
+      "restrictionDays": 6,
+      "periodDays": 14,
+      "whitelistDays": 6,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/mariy-el/"
+    },
+    "республика мордовия": {
+      "restrictionDays": 10,
+      "periodDays": 14,
+      "whitelistDays": 10,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/mordoviya/"
+    },
+    "вологодская область": {
+      "restrictionDays": 13,
+      "periodDays": 14,
+      "whitelistDays": 13,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/vologodskaya-oblast/"
+    },
+    "архангельская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/arkhangelskaya-oblast/"
+    },
+    "мурманская область": {
+      "restrictionDays": 12,
+      "periodDays": 14,
+      "whitelistDays": 12,
+      "lastNotedDay": "14 декабря",
+      "lastNotedDate": "2026-12-14",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/murmanskaya-oblast/"
+    },
+    "республика карелия": {
+      "restrictionDays": 12,
+      "periodDays": 14,
+      "whitelistDays": 12,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kareliya/"
+    },
+    "республика коми": {
+      "restrictionDays": 5,
+      "periodDays": 14,
+      "whitelistDays": 5,
+      "lastNotedDay": "11 декабря",
+      "lastNotedDate": "2026-12-11",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/komi/"
+    },
+    "новгородская область": {
+      "restrictionDays": 8,
+      "periodDays": 14,
+      "whitelistDays": 8,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/novgorodskaya-oblast/"
+    },
+    "псковская область": {
+      "restrictionDays": 9,
+      "periodDays": 14,
+      "whitelistDays": 9,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/pskovskaya-oblast/"
+    },
+    "калининградская область": {
+      "restrictionDays": 13,
+      "periodDays": 14,
+      "whitelistDays": 13,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kaliningradskaya-oblast/"
+    },
+    "курганская область": {
+      "restrictionDays": 9,
+      "periodDays": 14,
+      "whitelistDays": 9,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kurganskaya-oblast/"
+    },
+    "ямало-ненецкий автономный округ": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/yamalo-nenetskiy-ao/"
+    },
+    "томская область": {
+      "restrictionDays": 13,
+      "periodDays": 14,
+      "whitelistDays": 13,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/tomskaya-oblast/"
+    },
+    "республика алтай": {
+      "restrictionDays": 2,
+      "periodDays": 14,
+      "whitelistDays": null,
+      "lastNotedDay": "11 декабря",
+      "lastNotedDate": "2026-12-11",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/altay/"
+    },
+    "республика хакасия": {
+      "restrictionDays": 8,
+      "periodDays": 14,
+      "whitelistDays": 8,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/khakasiya/"
+    },
+    "республика тыва": {
+      "restrictionDays": 4,
+      "periodDays": 14,
+      "whitelistDays": 4,
+      "lastNotedDay": "14 декабря",
+      "lastNotedDate": "2026-12-14",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/tyva/"
+    },
+    "республика бурятия": {
+      "restrictionDays": 9,
+      "periodDays": 14,
+      "whitelistDays": 9,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/buryatiya/"
+    },
+    "забайкальский край": {
+      "restrictionDays": 9,
+      "periodDays": 14,
+      "whitelistDays": 9,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/zabaykalskiy-kray/"
+    },
+    "республика саха (якутия)": {
+      "restrictionDays": 10,
+      "periodDays": 14,
+      "whitelistDays": 10,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/sakha-yakutiya/"
+    },
+    "амурская область": {
+      "restrictionDays": 12,
+      "periodDays": 14,
+      "whitelistDays": 12,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/amurskaya-oblast/"
+    },
+    "хабаровский край": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/khabarovskiy-kray/"
+    },
+    "приморский край": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/primorskiy-kray/"
+    },
+    "сахалинская область": {
+      "restrictionDays": 10,
+      "periodDays": 14,
+      "whitelistDays": 10,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/sakhalinskaya-oblast/"
+    },
+    "магаданская область": {
+      "restrictionDays": 6,
+      "periodDays": 14,
+      "whitelistDays": null,
+      "lastNotedDay": "13 декабря",
+      "lastNotedDate": "2026-12-13",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/magadanskaya-oblast/"
+    },
+    "камчатский край": {
+      "restrictionDays": 3,
+      "periodDays": 14,
+      "whitelistDays": 3,
+      "lastNotedDay": "14 декабря",
+      "lastNotedDate": "2026-12-14",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kamchatskiy-kray/"
+    },
+    "республика калмыкия": {
+      "restrictionDays": 3,
+      "periodDays": 14,
+      "whitelistDays": 3,
+      "lastNotedDay": "11 декабря",
+      "lastNotedDate": "2026-12-11",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kalmykiya/"
+    },
+    "астраханская область": {
+      "restrictionDays": 13,
+      "periodDays": 14,
+      "whitelistDays": 13,
+      "lastNotedDay": "15 декабря",
+      "lastNotedDate": "2026-12-15",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/astrakhanskaya-oblast/"
+    },
+    "республика адыгея": {
+      "restrictionDays": 6,
+      "periodDays": 14,
+      "whitelistDays": 6,
+      "lastNotedDay": "14 декабря",
+      "lastNotedDate": "2026-12-14",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/adygeya/"
+    },
+    "карачаево-черкесская республика": {
+      "restrictionDays": 3,
+      "periodDays": 14,
+      "whitelistDays": 3,
+      "lastNotedDay": "5 декабря",
+      "lastNotedDate": "2026-12-05",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/karachaevo-cherkesiya/"
+    },
+    "кабардино-балкарская республика": {
+      "restrictionDays": 6,
+      "periodDays": 14,
+      "whitelistDays": 6,
+      "lastNotedDay": "14 декабря",
+      "lastNotedDate": "2026-12-14",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/kabardino-balkariya/"
+    },
+    "республика ингушетия": {
+      "restrictionDays": 4,
+      "periodDays": 14,
+      "whitelistDays": null,
+      "lastNotedDay": "10 декабря",
+      "lastNotedDate": "2026-12-10",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/ingushetiya/"
+    },
+    "республика крым": {
+      "restrictionDays": 0,
+      "periodDays": 14,
+      "whitelistDays": null,
+      "lastNotedDay": null,
+      "lastNotedDate": null,
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/krym/"
+    },
+    "севастополь": {
+      "restrictionDays": 0,
+      "periodDays": 14,
+      "whitelistDays": null,
+      "lastNotedDay": null,
+      "lastNotedDate": null,
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/sevastopol/"
+    }
+  },
   "taucloud": {
-    "checkedAt": "2026-12-16T06:17+00:00",
+    "checkedAt": "2026-12-16T17:46+00:00",
     "url": "https://taucloud.ru/belye-spiski/karta",
     "districts": {
       "ЦФО": {
-        "percentage": 88,
+        "percentage": 100,
         "enabled": null,
         "disabled": null,
         "measuredOperators": null,
         "percentageSource": "publisher summary",
-        "status": "possible"
+        "status": "confirmed"
       },
       "СЗФО": {
         "enabled": 0,
@@ -105,12 +735,12 @@
         "status": "unknown"
       },
       "ЮФО": {
-        "percentage": 29,
+        "percentage": 100,
         "enabled": null,
         "disabled": null,
         "measuredOperators": null,
         "percentageSource": "publisher summary",
-        "status": "possible"
+        "status": "confirmed"
       },
       "СКФО": {
         "enabled": 0,
@@ -128,7 +758,7 @@
         "status": "confirmed"
       },
       "УФО": {
-        "percentage": 86,
+        "percentage": 83,
         "enabled": null,
         "disabled": null,
         "measuredOperators": null,
@@ -160,7 +790,7 @@
         "status": "possible"
       },
       "Крым": {
-        "percentage": 18,
+        "percentage": 17,
         "enabled": null,
         "disabled": null,
         "measuredOperators": null,
@@ -170,288 +800,288 @@
     },
     "regions": {
       "москва": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "московская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "белгородская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "брянская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "владимирская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "воронежская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "ивановская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "калужская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "костромская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "курская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "липецкая область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "орловская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "рязанская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "смоленская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "тамбовская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "тверская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "тульская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "ярославская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЦФО",
-        "percentage": 88,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "республика адыгея": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЮФО",
-        "percentage": 29,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "республика калмыкия": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЮФО",
-        "percentage": 29,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "краснодарский край": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЮФО",
-        "percentage": 29,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "астраханская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЮФО",
-        "percentage": 29,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "волгоградская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЮФО",
-        "percentage": 29,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "ростовская область": {
-        "status": "possible",
+        "status": "confirmed",
         "district": "ЮФО",
-        "percentage": 29,
+        "percentage": 100,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "республика крым": {
         "status": "possible",
         "district": "Крым",
-        "percentage": 18,
+        "percentage": 17,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "севастополь": {
         "status": "possible",
         "district": "Крым",
-        "percentage": 18,
+        "percentage": 17,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -462,7 +1092,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -473,7 +1103,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -484,7 +1114,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -495,7 +1125,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -506,7 +1136,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -517,7 +1147,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -528,7 +1158,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -539,7 +1169,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -550,7 +1180,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -561,7 +1191,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -572,7 +1202,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -583,7 +1213,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -594,7 +1224,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -605,73 +1235,73 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "курганская область": {
         "status": "possible",
         "district": "УФО",
-        "percentage": 86,
+        "percentage": 83,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "свердловская область": {
         "status": "possible",
         "district": "УФО",
-        "percentage": 86,
+        "percentage": 83,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "тюменская область": {
         "status": "possible",
         "district": "УФО",
-        "percentage": 86,
+        "percentage": 83,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "челябинская область": {
         "status": "possible",
         "district": "УФО",
-        "percentage": 86,
+        "percentage": 83,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "ханты-мансийский автономный округ": {
         "status": "possible",
         "district": "УФО",
-        "percentage": 86,
+        "percentage": 83,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
       "ямало-ненецкий автономный округ": {
         "status": "possible",
         "district": "УФО",
-        "percentage": 86,
+        "percentage": 83,
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -682,7 +1312,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -693,7 +1323,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -704,7 +1334,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -715,7 +1345,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -726,7 +1356,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -737,7 +1367,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -748,7 +1378,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -759,7 +1389,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -770,7 +1400,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -781,7 +1411,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -792,7 +1422,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -803,7 +1433,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -814,7 +1444,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -825,7 +1455,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -836,7 +1466,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -847,7 +1477,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -858,7 +1488,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -869,7 +1499,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -880,7 +1510,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -891,7 +1521,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -902,7 +1532,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2026-12-16T06:17+00:00",
+        "checkedAt": "2026-12-16T17:46+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       }
