@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:35:02+00:00",
+  "updatedAt": "2026-12-17T21:46:26+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -102,14 +102,6 @@
       "summary": "ПСК попала в «белый список» Минцифры РФ Neva.Today"
     },
     {
-      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
-      "date": "Wed, 16 Dec 2026 19:21:19 GMT",
-      "source": "Вёрстка",
-      "regions": [],
-      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
-    },
-    {
       "title": "Какие сайты и сервисы входят в белый список Минцифры: актуальная информация - Код.ру",
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9KblplSFd3N3JOOVNOQzhPQzZIR0IyQ3I2SmNqU1hEYV83RDJ5eFVVNHc4ZEM3Y3E3SUJIdXhfa9IBREFVX3lxTE54SkJLTXpINFlJTjJ0YW9vSTR5emhvZkFER1RDdXhmQkpsN3lody1QOGg2SzcwUklHUm1nRWktOGlINHlF?oc=5",
       "date": "Wed, 14 Jan 2026 08:00:00 GMT",
@@ -160,6 +152,16 @@
         "Пермский край"
       ],
       "summary": "Пермский край: «белые списки» интернета без опасности — жители ждут ответа Techora.ru"
+    },
+    {
+      "title": "Операторы в Оренбурге вторые сутки ввели белые списки для мобильного интернета - Techora.ru",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQazQtaGVpRzlwbDFUQ09RQU1wMFNpOXdVZV9qeXhYN1EyYkp6Y0hXVUN3WU5jbzBnSVNtRGFYZWM4Z1EtVmRfUGxmUzhiYk9SaExhLTA3VXF6X2NBSTB1YlZKZkt4UVE0aVhKcjNzV0NlcDgzM3Y2dU9fMm9xRWE1WQ?oc=5",
+      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "source": "Techora.ru",
+      "regions": [
+        "Оренбургская область"
+      ],
+      "summary": "Операторы в Оренбурге вторые сутки ввели белые списки для мобильного интернета Techora.ru"
     },
     {
       "title": "Белые списки сайтов - PPT.ru",
@@ -316,6 +318,16 @@
       "source": "GoGov.ru",
       "regions": [],
       "summary": "Белые списки на домашнем интернете в России: когда введут и что происходит GoGov.ru"
+    },
+    {
+      "title": "Не работает мобильный интернет в Москве: ограничения 27-29 октября, время отключения и белые списки - CyberMeta",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1p6QW5CY1RmdDV0UmhWbUJGck9iNVE1Tk14alM0XzI0dVR5bUJ5Wk10ckJQdk1rWS1RTDVuem9kREF5SE1MRkZDOFE3Qjl4U0w1ZC1yZGd2RlZOeFhXQlgxWVhMYTVvU1E2cldfSXowbDdlLThobGp6NG0zTERCcTAtTmptSTYtUmF6cm9kbkxyUUs2a2QzZGQtSnhGLUdoV2J3YS1pa183ZUVSMFQtRW5pcXg?oc=5",
+      "date": "Tue, 27 Oct 2026 08:25:34 GMT",
+      "source": "CyberMeta",
+      "regions": [
+        "Москва"
+      ],
+      "summary": "Не работает мобильный интернет в Москве: ограничения 27-29 октября, время отключения и белые списки CyberMeta"
     },
     {
       "title": "У всех разные «белые списки». Почему? И кто их формирует? Разбор №44 - Теплица социальных технологий",
@@ -702,6 +714,14 @@
       "source": "Интерфакс",
       "regions": [],
       "summary": "Расширен \"белый список\" сайтов, доступных при ограничении мобильного интернета Интерфакс"
+    },
+    {
+      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
+      "date": "Thu, 17 Dec 2026 18:59:32 GMT",
+      "source": "Вёрстка",
+      "regions": [],
+      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
     },
     {
       "title": "Простыми словами: что такое «белые списки» и заменят ли они мобильный интернет в России - ForPost",
@@ -1262,24 +1282,6 @@
         "Оренбургская область"
       ],
       "summary": "«Белые списки». В Оренбурге ограничили мобильный интернет Оренбург Медиа"
-    },
-    {
-      "title": "А вас мы не пустим. В «белые списки» внесут не все сайты – количество мест строго ограничено - CNews.ru",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41ZE5DbE1tTlJ0eGs5ZC01NTRuTnNnOFRGNXpWSDUtaXdtQnowX2FpM2NhcHZoajZyMWE3aldkQ0FKMmNrQ2trWTRCYTZhdkhyTUs3dzlNSDBaQUxYRmQ0ZGN3blMtb3E1aERsUVJ4cGk2WVJD?oc=5",
-      "date": "Mon, 27 Apr 2026 07:00:00 GMT",
-      "source": "CNews.ru",
-      "regions": [],
-      "summary": "А вас мы не пустим. В «белые списки» внесут не все сайты – количество мест строго ограничено CNews.ru"
-    },
-    {
-      "title": "В Москве с 27 по 29 октября ограничат мобильную связь: работать будет белый список - iPhones.ru",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDBfaGFOSkRXZ1daVm53VnYtZnJIbDdoOFFYV2kwaUJ4Q0dWamxOanBPRXNWOTR6c0JNWkRMWGxGSi1zRV9HZDgyZDhBeFBDS3dBOUlpV0hEcmhrR3ZxTV9ZMHBlUFM3dVctOURSeHhpc0Z1UDBIY3Rtd20zeWIxMDVzay1lb2hhZDR5TnhVTjJ6bGVRV0h6QUZRalE?oc=5",
-      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "source": "iPhones.ru",
-      "regions": [
-        "Москва"
-      ],
-      "summary": "В Москве с 27 по 29 октября ограничат мобильную связь: работать будет белый список iPhones.ru"
     }
   ]
 }
