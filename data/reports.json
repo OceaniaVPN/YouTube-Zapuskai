@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:31:50+00:00",
+  "updatedAt": "2026-12-18T23:20:56+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -706,14 +706,6 @@
       "summary": "Расширен \"белый список\" сайтов, доступных при ограничении мобильного интернета Интерфакс"
     },
     {
-      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
-      "date": "Thu, 17 Dec 2026 18:59:32 GMT",
-      "source": "Вёрстка",
-      "regions": [],
-      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
-    },
-    {
       "title": "Простыми словами: что такое «белые списки» и заменят ли они мобильный интернет в России - ForPost",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3pRMWw1aWJEcjJtUzIxWWZSTlZQMVJ5WWJYb1dtR1NWdm1QWUc4NWNQTTYyM2UzNkpfNEkxbUZIbWZmSmk4cUtTX1R2R3VwUXA5YVZLRTJFeWZPUjNBTlhKUUFVYmxOSHM2ajJ3ZVJsR090VEg4dVc4WmhLVmQ3Vm5TZEZwU2xLbWp2bFdDSXVyMTNsTUR4ajlRYl8tWVNwamZLc3FuTTJhc3pIS3JadlVB?oc=5",
       "date": "Thu, 16 Apr 2026 07:00:00 GMT",
@@ -828,6 +820,14 @@
         "Москва"
       ],
       "summary": "«Отключения станут нормой»: почему в Москве не работает белый список сервисов RTVI"
+    },
+    {
+      "title": "Что сказал Путин про отключения интернета и \"белые списки\" на прямой линии 2026? - Neva.Today",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pWEgyZzNZMTRJOXZFbDdodjl3R3BvRk5zXzI2Wnk0dENPN3JSWWRfWVJmUnBORkN5WDVWU2dFY096a0J5Nm92c0ZGVnQwbHA5dDc0?oc=5",
+      "date": "Thu, 10 Dec 2026 12:51:11 GMT",
+      "source": "Neva.Today",
+      "regions": [],
+      "summary": "Что сказал Путин про отключения интернета и \"белые списки\" на прямой линии 2026? Neva.Today"
     },
     {
       "title": "Путина спросили про «белые списки». Он пообещал доработать механизм отключения интернета - ФОНТАНКА.ру",
@@ -1176,6 +1176,14 @@
       "summary": "Опубликован «белый список» сайтов, которые будут работать при отключении мобильного интернета Sostav.ru"
     },
     {
+      "title": "Белый список сайтов при отключении мобильного интернета - AppleInsider.ru",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlBQeGVna1hwNzhFWnlFTGNDSVRoQjRiaVl6dWpVSGRrZVd4dEw1QjhwbDUtR05QTVk2ckRyQUloVm9nZXRIQk9aU1RBWko4bld4b09vRFFJRTNFQ0dJZGZCenpOWnpoSEZkcE5kTU42WmdVX3YyWjIwMGE2VmxYQ2dKcEFhVUFfNmY0U2ZLendIanNCSTVqbi1YbGNYREhyOXYtX3UwSTJjc0duTFZLVHBVQi0wLWV6emszZTlQWXI?oc=5",
+      "date": "Sat, 13 Jun 2026 07:00:00 GMT",
+      "source": "AppleInsider.ru",
+      "regions": [],
+      "summary": "Белый список сайтов при отключении мобильного интернета AppleInsider.ru"
+    },
+    {
       "title": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта - Хабр",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ud1NXSThZLWhUWnhPdHJRcGhCSGZ1WTItSVp4UnFtX2ZMeWZURTFmTkdCcEVhZVZ0OGxTelRlNmtqMFdVRFBueUYxdl9kcjVMVjlwRnpMYnU5OTRRUk1RMzg2NXE3U2vSAVhBVV95cUxOcnVheEF6Z3QyaS1saHp2UFVjb2JIUFM5VmxzX3NzVjBZRU5UWUxpcGVIeU81WktGNFc0TFdLdVluemhPcndyOG5seER0RkNNSmdWclNIbmcz?oc=5",
       "date": "Sat, 12 Dec 2026 16:51:39 GMT",
@@ -1266,14 +1274,6 @@
     {
       "title": "РСХБ включен в \"белый список\" интернет-сервисов - Интерфакс",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uUHpQd29HWVpCa0FqdmJ1eHZlVnByTUVsQmVzdlhEbmdZREZDaHV3bUVSaS1hcU9rbFc3MHFiR2tBLUpkVjlreUs3MNIBS0FVX3lxTE1uUHpQd29HWVpCa0FqdmJ1eHZlVnByTUVsQmVzdlhEbmdZREZDaHV3bUVSaS1hcU9rbFc3MHFiR2tBLUpkVjlreUs3MA?oc=5",
-      "date": "Mon, 30 Nov 2026 06:22:00 GMT",
-      "source": "Интерфакс",
-      "regions": [],
-      "summary": "РСХБ включен в \"белый список\" интернет-сервисов Интерфакс"
-    },
-    {
-      "title": "РСХБ включен в \"белый список\" интернет-сервисов - Интерфакс",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zYjZYLUpJTkNBaXhPQXBqY2dselVnQWNWSXY2ZFNUWXNOWUE0SGtEQ3h2cm1qbDBYNmMtbEdoWDJmUXVZaS1HYU11NS1yOHfSAUtBVV95cUxNblB6UHdvR1laQmtBanZidXh2ZVZwck1FbEJlc3ZYRG5nWURGQ2h1d21FUmktYXFPa2xXNzBxYkdrQS1KZFY5a3lLNzA?oc=5",
       "date": "Mon, 30 Nov 2026 06:22:00 GMT",
       "source": "Интерфакс",
       "regions": [],
