@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:46:26+00:00",
+  "updatedAt": "2026-12-18T01:13:21+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -424,16 +424,6 @@
       "source": "Life.ru",
       "regions": [],
       "summary": "Белый список сервисов 2026: что работает при отключении мобильного интернета и как это устроено Life.ru"
-    },
-    {
-      "title": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики - GoHa.Ru",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHhDQWtOLTBRNDlnVDNwcDVBS3pHdVNYTmY1RjhudWJqNmxKcGNWb2pQVmw4bTViTU1RMzU0aDhfVFRLZHIzVHpiVUtfX1pZUXJySkNSNFpfMm11UU80amhla3dlMmJRbVJLWmt6T3Z3bFo4RW5uNlZNakVmSVFuWDhmamxuTHlnU1NidnpyNTFBS1NQcDUwLWxXZ0N1YTNXTDVVZXRmQmFNa2FOME9teWlrb2lpUU9xT1JPS1JWcTQ0UHJ4dUh6WG10OFdOcWdRUjVVRjNfSXVFSURtRHBBMndJRjQxRkdMcW4tXzJSWHRqYUpkRURr?oc=5",
-      "date": "Tue, 15 Dec 2026 22:05:21 GMT",
-      "source": "GoHa.Ru",
-      "regions": [
-        "Республика Тыва"
-      ],
-      "summary": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики GoHa.Ru"
     },
     {
       "title": "Обзор платформы | Получение сведений, необходимых для включения ресурса в белый список Минцифры - Yandex Cloud",
@@ -1282,6 +1272,16 @@
         "Оренбургская область"
       ],
       "summary": "«Белые списки». В Оренбурге ограничили мобильный интернет Оренбург Медиа"
+    },
+    {
+      "title": "В Москве с 27 по 29 октября ограничат мобильную связь: работать будет белый список - iPhones.ru",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDBfaGFOSkRXZ1daVm53VnYtZnJIbDdoOFFYV2kwaUJ4Q0dWamxOanBPRXNWOTR6c0JNWkRMWGxGSi1zRV9HZDgyZDhBeFBDS3dBOUlpV0hEcmhrR3ZxTV9ZMHBlUFM3dVctOURSeHhpc0Z1UDBIY3Rtd20zeWIxMDVzay1lb2hhZDR5TnhVTjJ6bGVRV0h6QUZRalE?oc=5",
+      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "source": "iPhones.ru",
+      "regions": [
+        "Москва"
+      ],
+      "summary": "В Москве с 27 по 29 октября ограничат мобильную связь: работать будет белый список iPhones.ru"
     }
   ]
 }
