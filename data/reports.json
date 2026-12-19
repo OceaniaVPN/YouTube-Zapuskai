@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:21:51+00:00",
+  "updatedAt": "2026-12-19T19:31:45+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -1148,6 +1148,14 @@
       "summary": "Опубликовали «белый список» доступных интернет‑ресурсов в Тамбовской области Притамбовье"
     },
     {
+      "title": "«Белый список» сайтов от Минцифры - Правительство Брянской области",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZlM1bFF6bTZEN25PY1VZWWw4Y2Q5RDZBUTJtdFY5a0pycUxLbDJlODZNWWVBZlZqaVo2OFhCNC1Xb1NKVllGT2hKTDUzd3I3M0xRNWtUTXA3RWM?oc=5",
+      "date": "Sat, 19 Dec 2026 09:40:34 GMT",
+      "source": "Правительство Брянской области",
+      "regions": [],
+      "summary": "«Белый список» сайтов от Минцифры Правительство Брянской области"
+    },
+    {
       "title": "Обновился белый список сайтов Рунета: какие сервисы останутся доступны при ограничениях мобильного интернета - CyberMeta",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmFIaG9zV1RrOFk0TnM0SW90RFNYOW5UME9YZXZpRmtUQ3l4MVRRM19CLUZ1Rk10b3V4dVdrWnZVQU4zSTQwUEx0bUV3d0lzS2VuTUxYcGVsWnkwckZockUtZmM4ZXRIYUc2aC1QOGIzZFV1Y0s3SGQyUjdZSDJaT2ZWYWxWZFRaRU1saFBBeHN0SGJnYnFsQ3hoLWpDdktRZWQwajE0TVpYRmFjc3U1aDFjZUVJM3pLTF9WQVQ1Tmk0UmMtd0pzWG9QSm1yNGJXc185bUNHb1VIbU5FSlF2bDNn?oc=5",
       "date": "Sat, 15 Nov 2025 08:00:00 GMT",
@@ -1270,14 +1278,6 @@
       "source": "Русская служба The Moscow Times",
       "regions": [],
       "summary": "Интернет-операторам велели создать для россиян отдельную сеть из сайтов «белого списка Русская служба The Moscow Times"
-    },
-    {
-      "title": "РБК: Минцифры попросило хостинг‑ и CDN‑провайдеров выделить IP‑адреса белого списка сайтов в отдельные подсети - Хабр",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MVVhsR2hPdDJmbzdRcHNoSTdkcU1KTmZEd1R6aTBodWhlMjdQOGVwUGNiUjZYLVQ5WUV3d1FfRXhCS3h2WHo0LTJWLUNSZ9IBWEFVX3lxTE56Q1NnSnZPZ3hjQl9YZXJlZGhzZkVJSWNrN3hEbFFZTDBUNkpWOElDeTNkbXF2X25ZX3kza3oxbWMzY29qMDBHUjlzMmlpeG83Vk54QlI5RUI?oc=5",
-      "date": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "source": "Хабр",
-      "regions": [],
-      "summary": "РБК: Минцифры попросило хостинг‑ и CDN‑провайдеров выделить IP‑адреса белого списка сайтов в отдельные подсети Хабр"
     }
   ]
 }
