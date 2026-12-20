@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:32:52+00:00",
+  "updatedAt": "2026-12-20T14:03:00+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -320,14 +320,6 @@
       "summary": "Белые списки на домашнем интернете в России: когда введут и что происходит GoGov.ru"
     },
     {
-      "title": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета - Новости Новомосковск сегодня",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVdKNThZT0V4M1VmalN5eGM1SDNMOG51YjBHZHZGRUE4dkVaZ3hFZnhZMll4VXpENmFUYm92Y3V1SXVISF9pMnVCcTdSRWVuRjZiVGtzUG1IZw?oc=5",
-      "date": "Tue, 27 Oct 2026 15:19:06 GMT",
-      "source": "Новости Новомосковск сегодня",
-      "regions": [],
-      "summary": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета Новости Новомосковск сегодня"
-    },
-    {
       "title": "Не работает мобильный интернет в Москве: ограничения 27-29 октября, время отключения и белые списки - CyberMeta",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1p6QW5CY1RmdDV0UmhWbUJGck9iNVE1Tk14alM0XzI0dVR5bUJ5Wk10ckJQdk1rWS1RTDVuem9kREF5SE1MRkZDOFE3Qjl4U0w1ZC1yZGd2RlZOeFhXQlgxWVhMYTVvU1E2cldfSXowbDdlLThobGp6NG0zTERCcTAtTmptSTYtUmF6cm9kbkxyUUs2a2QzZGQtSnhGLUdoV2J3YS1pa183ZUVSMFQtRW5pcXg?oc=5",
       "date": "Tue, 27 Oct 2026 08:25:34 GMT",
@@ -336,6 +328,14 @@
         "Москва"
       ],
       "summary": "Не работает мобильный интернет в Москве: ограничения 27-29 октября, время отключения и белые списки CyberMeta"
+    },
+    {
+      "title": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета - Новости Новомосковск сегодня",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVdKNThZT0V4M1VmalN5eGM1SDNMOG51YjBHZHZGRUE4dkVaZ3hFZnhZMll4VXpENmFUYm92Y3V1SXVISF9pMnVCcTdSRWVuRjZiVGtzUG1IZw?oc=5",
+      "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "source": "Новости Новомосковск сегодня",
+      "regions": [],
+      "summary": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета Новости Новомосковск сегодня"
     },
     {
       "title": "У всех разные «белые списки». Почему? И кто их формирует? Разбор №44 - Теплица социальных технологий",
@@ -1042,6 +1042,14 @@
       "summary": "Минцифры: «Белый список» используется только при ограничении мобильного интернета НИА-Красноярск"
     },
     {
+      "title": "«Белый список» сайтов от Минцифры? Разбираемся - «Пламя труда»",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVZYWGFyVHpYZ0w4aWxOYnNfOXFfR04zb3BhX25VMHdxR05IU0pzcWJkcDExVV9ITmkyajNRTzBKOTRwRHRFWl95TW1rRnZuWnNJejM2RGxxYVlrdEkxQ29sUmRQQnYyLV95cUk5NDBKYnpCSW5oaGgyUzFIOTd6VlVmSmV3Zy1wOVVXcEYxTjF4TWUwTG5HTnNydVZvNFlr?oc=5",
+      "date": "Sun, 20 Dec 2026 08:47:25 GMT",
+      "source": "«Пламя труда»",
+      "regions": [],
+      "summary": "«Белый список» сайтов от Минцифры? Разбираемся «Пламя труда»"
+    },
+    {
       "title": "В Архангельской области мобильный интернет ограничили белым списком - Techora.ru",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHhZNkdzTnpEQ2F0TzlIQ0JSeHRodnU5MnlYaU1YM0lKeWUxdnd1VER1OElXWmZBUHVqWUY3WWRKVkQtSWM1TnRhbFJtUmFKa1Y0YkZuVEhuZi1xWEhnVmw5NDF2Um1NUHdCU3lOVFdKcjhFNTNhRGk1LWVQTzJOZEN0S2FDUHpEZENpSnFMWnJGUQ?oc=5",
       "date": "Sun, 20 Dec 2026 05:27:18 GMT",
@@ -1234,7 +1242,7 @@
     {
       "title": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта - Хабр",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ud1NXSThZLWhUWnhPdHJRcGhCSGZ1WTItSVp4UnFtX2ZMeWZURTFmTkdCcEVhZVZ0OGxTelRlNmtqMFdVRFBueUYxdl9kcjVMVjlwRnpMYnU5OTRRUk1RMzg2NXE3U2vSAVhBVV95cUxOcnVheEF6Z3QyaS1saHp2UFVjb2JIUFM5VmxzX3NzVjBZRU5UWUxpcGVIeU81WktGNFc0TFdLdVluemhPcndyOG5seER0RkNNSmdWclNIbmcz?oc=5",
-      "date": "Sat, 12 Dec 2026 16:51:39 GMT",
+      "date": "Sat, 12 Dec 2026 08:00:00 GMT",
       "source": "Хабр",
       "regions": [],
       "summary": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта Хабр"
@@ -1270,14 +1278,6 @@
       "source": "ВКонтакте",
       "regions": [],
       "summary": "В Карелии ограничили работу мобильного интернетаОткрываются только ресурсы из «белого списка» Минцифры России.[#alias|rk. 2026 ВКонтакте"
-    },
-    {
-      "title": "Казино и VPN пробрались в белый список: Минцифры требует «расселить» разрешённые сайты - SecurityLab.ru",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nc2lueFVuRlVQRExpcnk5dXQ2bFc3M0NrbXU0OEVzM21RNmVJNE9QU3JWa3FFcVZobGVEZ1h0MVpWeVM5SnEwYkhBMzdQM3djTmdIaA?oc=5",
-      "date": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "source": "SecurityLab.ru",
-      "regions": [],
-      "summary": "Казино и VPN пробрались в белый список: Минцифры требует «расселить» разрешённые сайты SecurityLab.ru"
     }
   ]
 }
