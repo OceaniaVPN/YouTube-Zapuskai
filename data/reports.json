@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:16:54+00:00",
+  "updatedAt": "2026-12-20T22:06:19+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -320,14 +320,6 @@
       "summary": "Белые списки на домашнем интернете в России: когда введут и что происходит GoGov.ru"
     },
     {
-      "title": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета - Новости Новомосковск сегодня",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVdKNThZT0V4M1VmalN5eGM1SDNMOG51YjBHZHZGRUE4dkVaZ3hFZnhZMll4VXpENmFUYm92Y3V1SXVISF9pMnVCcTdSRWVuRjZiVGtzUG1IZw?oc=5",
-      "date": "Tue, 27 Oct 2026 15:19:06 GMT",
-      "source": "Новости Новомосковск сегодня",
-      "regions": [],
-      "summary": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета Новости Новомосковск сегодня"
-    },
-    {
       "title": "Не работает мобильный интернет в Москве: ограничения 27-29 октября, время отключения и белые списки - CyberMeta",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1p6QW5CY1RmdDV0UmhWbUJGck9iNVE1Tk14alM0XzI0dVR5bUJ5Wk10ckJQdk1rWS1RTDVuem9kREF5SE1MRkZDOFE3Qjl4U0w1ZC1yZGd2RlZOeFhXQlgxWVhMYTVvU1E2cldfSXowbDdlLThobGp6NG0zTERCcTAtTmptSTYtUmF6cm9kbkxyUUs2a2QzZGQtSnhGLUdoV2J3YS1pa183ZUVSMFQtRW5pcXg?oc=5",
       "date": "Tue, 27 Oct 2026 08:25:34 GMT",
@@ -336,6 +328,14 @@
         "Москва"
       ],
       "summary": "Не работает мобильный интернет в Москве: ограничения 27-29 октября, время отключения и белые списки CyberMeta"
+    },
+    {
+      "title": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета - Новости Новомосковск сегодня",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVdKNThZT0V4M1VmalN5eGM1SDNMOG51YjBHZHZGRUE4dkVaZ3hFZnhZMll4VXpENmFUYm92Y3V1SXVISF9pMnVCcTdSRWVuRjZiVGtzUG1IZw?oc=5",
+      "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "source": "Новости Новомосковск сегодня",
+      "regions": [],
+      "summary": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета Новости Новомосковск сегодня"
     },
     {
       "title": "У всех разные «белые списки». Почему? И кто их формирует? Разбор №44 - Теплица социальных технологий",
@@ -1180,6 +1180,16 @@
       "summary": "Опубликовали «белый список» доступных интернет‑ресурсов в Тамбовской области Притамбовье"
     },
     {
+      "title": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики - GoHa.Ru",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHhDQWtOLTBRNDlnVDNwcDVBS3pHdVNYTmY1RjhudWJqNmxKcGNWb2pQVmw4bTViTU1RMzU0aDhfVFRLZHIzVHpiVUtfX1pZUXJySkNSNFpfMm11UU80amhla3dlMmJRbVJLWmt6T3Z3bFo4RW5uNlZNakVmSVFuWDhmamxuTHlnU1NidnpyNTFBS1NQcDUwLWxXZ0N1YTNXTDVVZXRmQmFNa2FOME9teWlrb2lpUU9xT1JPS1JWcTQ0UHJ4dUh6WG10OFdOcWdRUjVVRjNfSXVFSURtRHBBMndJRjQxRkdMcW4tXzJSWHRqYUpkRURr?oc=5",
+      "date": "Sat, 19 Dec 2026 18:36:40 GMT",
+      "source": "GoHa.Ru",
+      "regions": [
+        "Республика Тыва"
+      ],
+      "summary": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики GoHa.Ru"
+    },
+    {
       "title": "«Белый список» сайтов от Минцифры - Правительство Брянской области",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZlM1bFF6bTZEN25PY1VZWWw4Y2Q5RDZBUTJtdFY5a0pycUxLbDJlODZNWWVBZlZqaVo2OFhCNC1Xb1NKVllGT2hKTDUzd3I3M0xRNWtUTXA3RWM?oc=5",
       "date": "Sat, 19 Dec 2026 09:40:34 GMT",
@@ -1270,14 +1280,6 @@
       "source": "Meduza",
       "regions": [],
       "summary": "Жители Московской области пожаловались, что провайдеры ввели «белый список» на домашнем интернете. Эксперты посчитали, что речь о мобильном интернете Meduza"
-    },
-    {
-      "title": "Жители Подмосковья пожаловались на «белый список» на домашнем интернете - Газета «Совершенно Секретно",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN01BcDVIQnJwcTdldHBzUXM0YVVpSlBrb1JzZDVtV1NDNTNQUW1oeUhCRzNhRXFLU2oyRjg4N2JFWXpVMHpldngycENQSjNVNXNVUXp3RkR5NXZJaXBYdC1FZEZRcjlLbzZVenUyc0hOd1NScE44VVFHQlM4a2x6elVQUmxPaDRwdmFwRHEtYmpqZDY0QnV5VUVkX0VtVFh4NTNUS2dJOA?oc=5",
-      "date": "Sat, 02 May 2026 07:00:00 GMT",
-      "source": "Газета «Совершенно Секретно",
-      "regions": [],
-      "summary": "Жители Подмосковья пожаловались на «белый список» на домашнем интернете Газета «Совершенно Секретно"
     }
   ]
 }
