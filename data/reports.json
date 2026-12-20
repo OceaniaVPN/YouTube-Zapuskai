@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:40:52+00:00",
+  "updatedAt": "2026-12-20T07:32:52+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -320,6 +320,14 @@
       "summary": "Белые списки на домашнем интернете в России: когда введут и что происходит GoGov.ru"
     },
     {
+      "title": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета - Новости Новомосковск сегодня",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVdKNThZT0V4M1VmalN5eGM1SDNMOG51YjBHZHZGRUE4dkVaZ3hFZnhZMll4VXpENmFUYm92Y3V1SXVISF9pMnVCcTdSRWVuRjZiVGtzUG1IZw?oc=5",
+      "date": "Tue, 27 Oct 2026 15:19:06 GMT",
+      "source": "Новости Новомосковск сегодня",
+      "regions": [],
+      "summary": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета Новости Новомосковск сегодня"
+    },
+    {
       "title": "Не работает мобильный интернет в Москве: ограничения 27-29 октября, время отключения и белые списки - CyberMeta",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1p6QW5CY1RmdDV0UmhWbUJGck9iNVE1Tk14alM0XzI0dVR5bUJ5Wk10ckJQdk1rWS1RTDVuem9kREF5SE1MRkZDOFE3Qjl4U0w1ZC1yZGd2RlZOeFhXQlgxWVhMYTVvU1E2cldfSXowbDdlLThobGp6NG0zTERCcTAtTmptSTYtUmF6cm9kbkxyUUs2a2QzZGQtSnhGLUdoV2J3YS1pa183ZUVSMFQtRW5pcXg?oc=5",
       "date": "Tue, 27 Oct 2026 08:25:34 GMT",
@@ -352,14 +360,6 @@
       "source": "Пресс-релиз.ру",
       "regions": [],
       "summary": "Зарядные станции PUNKT E включены в «белые списки» Пресс-релиз.ру"
-    },
-    {
-      "title": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета - Новости Новомосковск сегодня",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVdKNThZT0V4M1VmalN5eGM1SDNMOG51YjBHZHZGRUE4dkVaZ3hFZnhZMll4VXpENmFUYm92Y3V1SXVISF9pMnVCcTdSRWVuRjZiVGtzUG1IZw?oc=5",
-      "date": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "source": "Новости Новомосковск сегодня",
-      "regions": [],
-      "summary": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета Новости Новомосковск сегодня"
     },
     {
       "title": "Нижегородцам рассказали о расширении «белого списка» при ограничении интернета - newsnn.ru",
@@ -1042,6 +1042,22 @@
       "summary": "Минцифры: «Белый список» используется только при ограничении мобильного интернета НИА-Красноярск"
     },
     {
+      "title": "В Архангельской области мобильный интернет ограничили белым списком - Techora.ru",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHhZNkdzTnpEQ2F0TzlIQ0JSeHRodnU5MnlYaU1YM0lKeWUxdnd1VER1OElXWmZBUHVqWUY3WWRKVkQtSWM1TnRhbFJtUmFKa1Y0YkZuVEhuZi1xWEhnVmw5NDF2Um1NUHdCU3lOVFdKcjhFNTNhRGk1LWVQTzJOZEN0S2FDUHpEZENpSnFMWnJGUQ?oc=5",
+      "date": "Sun, 20 Dec 2026 05:27:18 GMT",
+      "source": "Techora.ru",
+      "regions": [],
+      "summary": "В Архангельской области мобильный интернет ограничили белым списком Techora.ru"
+    },
+    {
+      "title": "Брянцам объяснили, когда не поможет даже «белый список» Минцифры России - Интернет-газета «Брянские новости",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVNSjR1cEJnQkRxWTk2T2lXbmsxR3MyeVJ4d21lZXpTSVQtZjlpLW5SQ1lIeGlGSkloTnJWUk9tU19vamg3Ymg1eWlDbUN4d2dDeU0wOXh2UnNFVTdhMXhneHE5ODFHMGNRZmQ0OXJ2RFE3R09TcmhJVnJ1YjdZRDBlWWpjeFBaMy1iR1l5UE56dEwwdWhSODZjTHN0Q2gwY0IyX0ctTTliZ1lNU29QT3VfNA?oc=5",
+      "date": "Sun, 20 Dec 2026 04:00:00 GMT",
+      "source": "Интернет-газета «Брянские новости",
+      "regions": [],
+      "summary": "Брянцам объяснили, когда не поможет даже «белый список» Минцифры России Интернет-газета «Брянские новости"
+    },
+    {
       "title": "В Архангельской области и Коми ввели белые списки для мобильного интернета - Techora.ru",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vQjBQVXQxa2h1RmdBZG1TRmlOZ2wwRjFSTnBZZklVeTU4eG4waG94Mm5MbU0wYmFBekU5SUJQTjFRVTlQX2RNb0hGaEFvZ04xS0M2Q1Bfc1lGelZhc19KV1RjVllEVVlhZ3JtUTlwcWFfNmlLdWVXRTlHRQ?oc=5",
       "date": "Sun, 02 Aug 2026 07:00:00 GMT",
@@ -1262,22 +1278,6 @@
       "source": "SecurityLab.ru",
       "regions": [],
       "summary": "Казино и VPN пробрались в белый список: Минцифры требует «расселить» разрешённые сайты SecurityLab.ru"
-    },
-    {
-      "title": "Минцифры России проверит сайты из \"белого списка\" на запрещенный контент - Настоящее Время",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHpKVFdHSXY5cUMzNmhEVUk0V0Y5ZnIxR0d4d1BNSElVTU5uTWEtRTdQckRmcEt6TWNQMk1oTVdiUjN5RUVYcmpnM1haa25TWV9KTWVVNl9mU3ZWUmtQMTdsTFNrcFFLaWF4YnBpY1JmSmttV0ZjOEtXTnBuQWxGanJXRWJBVXpDOEhDQS1LZ3BuNE56VHR2Ul9MbEZMdTlUNHYwTldQVXBnaVpkWWpwdkVZemd0QjDSAboBQVVfeXFMTmZOdDZlUFFxNkRMYm5yZTlJUFExcENpRFpMWUYwVzdrWUJoQkgtczYtUkxQdXVGQmp2YXJwU2drd0M4My1HampNZHZMSlQ3UFM3YjdUNVdPZ2k1NnE4OExSOTJDY3ZWZG5ST1BMY1ZYU0pIMGdkdXowY29UVEJ2aGZ0SERjbW1ONzE0UWVUNG5Pa3FTSlE2UVdQdURudm9IVGsyQTRSR0NtMGEyR2xnRkV4Tk0zTnc0V21n?oc=5",
-      "date": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "source": "Настоящее Время",
-      "regions": [],
-      "summary": "Минцифры России проверит сайты из \"белого списка\" на запрещенный контент Настоящее Время"
-    },
-    {
-      "title": "Интернет-операторам велели создать для россиян отдельную сеть из сайтов «белого списка - Русская служба The Moscow Times",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOTk0eklGaUdOcXo3NTlfSjRocG0wMVJqNVZhYl9JNWMtMFNkeGlKbmlxd3pkTWZkQThzaVJPLWNtUWZXZmlMV21JSGxjQ05raGFZQWN4V3RSNFBoUF9kNGx0RkowMmEwVnJxakVYMkxCcDU3YlhybzRxb2Q3a1VWVm41OXZNaE1vcC1oV1BDVUcybWh0ZDJCRjA2XzlQWWlVTENtUGJJUTJZLTc0cTl3WktnMUNDSDRFRWVJSnNqdnhQVkFZZGNoU09JQ3RiZw?oc=5",
-      "date": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "source": "Русская служба The Moscow Times",
-      "regions": [],
-      "summary": "Интернет-операторам велели создать для россиян отдельную сеть из сайтов «белого списка Русская служба The Moscow Times"
     }
   ]
 }
