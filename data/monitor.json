@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-21T01:49:08+00:00",
-  "lastSuccessAt": "2026-12-21T01:49:08+00:00",
+  "lastAttemptAt": "2026-12-21T08:21:33+00:00",
+  "lastSuccessAt": "2026-12-21T08:21:33+00:00",
   "error": "Часть источников недоступна; успешные источники сохранены.",
   "details": [
     "Taucloud: TimeoutError: The read operation timed out"
@@ -10,7 +10,7 @@
   "totalFeeds": 7,
   "reportsFound": 85,
   "shutdownApiOk": true,
-  "shutdownApiUpdatedAt": "2026-12-21T04:44:00+03:00",
+  "shutdownApiUpdatedAt": "2026-12-21T11:15:00+03:00",
   "shutdownApiRegionsWithSignals": 0,
   "attribution": "shutdown.fyi / Монитор Рунета — На связи",
   "shutdownApiRegionsTotal": 85,
