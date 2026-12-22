@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:23:59+00:00",
+  "updatedAt": "2026-12-22T16:29:58+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -392,6 +392,14 @@
       "source": "Финансы Mail",
       "regions": [],
       "summary": "В Совфеде предложили включить в «белые списки» программы для МСП Финансы Mail"
+    },
+    {
+      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
+      "date": "Tue, 22 Dec 2026 09:01:29 GMT",
+      "source": "Вёрстка",
+      "regions": [],
+      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
     },
     {
       "title": "В Госдуме предложили включить Steam в «белые списки» сайтов - Overclockers.ru",
@@ -982,6 +990,14 @@
       "summary": "Белые списки. В Оренбурге сбоит мобильный интернет Оренбург Медиа"
     },
     {
+      "title": "Не пустили в «белый список» Минцифры? Пять способов не потерять клиентов с мобильного - Sostav.ru",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xbmxBdVFIRzFoNjB4U0Y4V2RfSURzcE1HMWt1Rk1wQjlrLTVIQVZhS0lhc1JrY05VNEI3VW5xQkdUWlFQcGNOZnRVZmRuWFRWMGVJ?oc=5",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "source": "Sostav.ru",
+      "regions": [],
+      "summary": "Не пустили в «белый список» Минцифры? Пять способов не потерять клиентов с мобильного Sostav.ru"
+    },
+    {
       "title": "Россельхозбанк усиливает устойчивость сервисов, переходя на проводной интернет и белые списки - InvestFuture",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM2h0Q3EzNHM3Z1JMQlY2NW14UmxLdjJVdVpMZEV6Z0JqX09PeHZTd1h3MmphRHpEakthOVRkNTZ6bG82TWltYzhtSlc2WWNKaEUtaEFTM2h2R3I4aVJ6Rnk5ZEJTa2YzZm9vSmZFU2NkUXI4NmVTQmc1UHh0TUhkVFRYRXU0bmZFUlZUNy16S0ZPQXVkMkhMMm01dlhDYm43X1VBU2FjLTRPSE9EeERSOWJXSkdZRGpsVDE3RnR4VG4tZF9kTUs5dmxYczlhWWNtamJFUw?oc=5",
       "date": "Thu, 02 Jul 2026 07:00:00 GMT",
@@ -1264,22 +1280,6 @@
       "source": "Хабр",
       "regions": [],
       "summary": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта Хабр"
-    },
-    {
-      "title": "Белый список для мобильного интернета: какими ресурсами можно будет пользоваться - udm-info.ru",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbm81ZXphVFBfUXAzOGVjUHBLTmMyNFN5OHE2V0o3MkNxcVBHeHFvM3NLaUdUeEd3TWFrQTZBT2JPU1ZmVExoeEczbU9JNS03SzluV0F6eUVDOXFxT2hBX3NYeXBLTERmQUJCSkRZSHFoNEstajhBYnIzRHBwTXlxMDg5SU1rWnRlSXB5aUVmYjFJeEJDcW9EMHUwMXdMMktrVm1qa1QydjRLNl9xX2VOWXE0RlVhRUlpSW4zaWJfc1Q?oc=5",
-      "date": "Sat, 06 Sep 2025 07:00:00 GMT",
-      "source": "udm-info.ru",
-      "regions": [],
-      "summary": "Белый список для мобильного интернета: какими ресурсами можно будет пользоваться udm-info.ru"
-    },
-    {
-      "title": "Жители Московской области пожаловались, что провайдеры ввели «белый список» на домашнем интернете. Эксперты посчитали, что речь о мобильном интернете - Meduza",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWNGa1VOY0U4V0NTTkdKckZ0ZHNHT21JVTRvc0FSX1h1NGF2REVnLUMxZDZ6RlZ5aHZsXzRXMm9hN19jWnBycWtfdHN5MV9GUzZqZk9oVzhobWhRdDJnaV9hVEg5RFJhSHIzWFRMejNBaDJ5RUFtc0E5ai1LbC0xaEU0Wlo4NUVYSkVTVjBqT21lTkdBUldvaktlSFBZQzc3U1psUVd6X2ZiaUM3RV9PU2tkdFE5RlU3d0FaMl9oR21CS2ZhSl9fRW8yZ9IB0AFBVV95cUxNRzJjQnlMVk05cmN6MEN4Zzh4M0sxVDFqMHNJZDJUQm1nay16SkpHR2FkTkw4NlJCSXdIQWphZGJwajhrc0h3MGJfTVFsUVdJeUNqaUNlREI2VFppN0tKaHdfUGhJYzF5bUprdzZrOWs1X2lCS2ZlaHphN3NWN1I2M29ub1BTaFlLRzA2SmRRUVhZTEw4RDlEZFFvSTJOYXU0XzNwMzRpLVNYQXVjVjduVjNjMmNiQkhkbE9kQ3A1SUM4TzJ5Mm9DV2hLN1RIQTl6?oc=5",
-      "date": "Sat, 02 May 2026 07:00:00 GMT",
-      "source": "Meduza",
-      "regions": [],
-      "summary": "Жители Московской области пожаловались, что провайдеры ввели «белый список» на домашнем интернете. Эксперты посчитали, что речь о мобильном интернете Meduza"
     }
   ]
 }
