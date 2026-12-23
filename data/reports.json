@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:58:32+00:00",
+  "updatedAt": "2026-12-23T08:17:19+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -50,6 +50,14 @@
       "source": "newsnn.ru",
       "regions": [],
       "summary": "«Белые списки» отменят? Каким будет интернет в Нижнем Новгороде после окончания СВО newsnn.ru"
+    },
+    {
+      "title": "Доступ — к сайтам «белого списка». В Архангельской области ограничили мобильный интернет - 29.ru",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OSFJ2aHY4cEpQSmRlRE9nSWJNNjBHaE9rQ0M5RENXV3hxaEZOcGhpQTBRQ0Fna2llRGwycmlOUF9DY2lOZDROZlFVR2N1bmllaU1JVEVMU3BZT0FQd0E?oc=5",
+      "date": "Wed, 23 Dec 2026 07:40:00 GMT",
+      "source": "29.ru",
+      "regions": [],
+      "summary": "Доступ — к сайтам «белого списка». В Архангельской области ограничили мобильный интернет 29.ru"
     },
     {
       "title": "В России хотят отменить белые списки, но интернет будет по пропускам - AppleInsider.ru",
@@ -1272,14 +1280,6 @@
       "source": "AppleInsider.ru",
       "regions": [],
       "summary": "Белый список сайтов при отключении мобильного интернета AppleInsider.ru"
-    },
-    {
-      "title": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта - Хабр",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ud1NXSThZLWhUWnhPdHJRcGhCSGZ1WTItSVp4UnFtX2ZMeWZURTFmTkdCcEVhZVZ0OGxTelRlNmtqMFdVRFBueUYxdl9kcjVMVjlwRnpMYnU5OTRRUk1RMzg2NXE3U2vSAVhBVV95cUxOcnVheEF6Z3QyaS1saHp2UFVjb2JIUFM5VmxzX3NzVjBZRU5UWUxpcGVIeU81WktGNFc0TFdLdVluemhPcndyOG5seER0RkNNSmdWclNIbmcz?oc=5",
-      "date": "Sat, 12 Dec 2026 08:00:00 GMT",
-      "source": "Хабр",
-      "regions": [],
-      "summary": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта Хабр"
     }
   ]
 }
