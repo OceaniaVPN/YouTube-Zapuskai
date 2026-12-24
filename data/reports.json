@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:01:05+00:00",
+  "updatedAt": "2026-12-24T21:54:47+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -418,6 +418,14 @@
       "source": "Вёрстка",
       "regions": [],
       "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
+    },
+    {
+      "title": "Школьникам в одном регионе РФ запретят доступ к сайтам не из \"белого списка\" - RTVI",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUM1V0pkQ3JDSmp3X05mMWFpUXBGX0tBeVUtdXlTbkhoY0p1c3JKcjEtTjJna2ZVWmlIMW84QlZfYVJERzZYZ1VwaUswQ0lFemo4cktKV0tkd0ZvTVdfbHhjNTEzenMtc2l2LXZjbjQ5SGdaeWhiTnlKOFkycklVZ0NyTmJVZ2o4MlNaLVBCWlF2VHFBTTRCODU3UQ?oc=5",
+      "date": "Tue, 17 Nov 2026 21:21:38 GMT",
+      "source": "RTVI",
+      "regions": [],
+      "summary": "Школьникам в одном регионе РФ запретят доступ к сайтам не из \"белого списка\" RTVI"
     },
     {
       "title": "В Госдуме предложили включить Steam в «белые списки» сайтов - Overclockers.ru",
@@ -1272,14 +1280,6 @@
       "source": "Sostav.ru",
       "regions": [],
       "summary": "Опубликован «белый список» сайтов, которые будут работать при отключении мобильного интернета Sostav.ru"
-    },
-    {
-      "title": "Белый список сайтов при отключении мобильного интернета - AppleInsider.ru",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlBQeGVna1hwNzhFWnlFTGNDSVRoQjRiaVl6dWpVSGRrZVd4dEw1QjhwbDUtR05QTVk2ckRyQUloVm9nZXRIQk9aU1RBWko4bld4b09vRFFJRTNFQ0dJZGZCenpOWnpoSEZkcE5kTU42WmdVX3YyWjIwMGE2VmxYQ2dKcEFhVUFfNmY0U2ZLendIanNCSTVqbi1YbGNYREhyOXYtX3UwSTJjc0duTFZLVHBVQi0wLWV6emszZTlQWXI?oc=5",
-      "date": "Sat, 13 Jun 2026 07:00:00 GMT",
-      "source": "AppleInsider.ru",
-      "regions": [],
-      "summary": "Белый список сайтов при отключении мобильного интернета AppleInsider.ru"
     }
   ]
 }
