@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:01:20+00:00",
+  "updatedAt": "2026-12-26T08:26:22+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -410,14 +410,6 @@
         "Республика Тыва"
       ],
       "summary": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики GoHa.Ru"
-    },
-    {
-      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
-      "date": "Tue, 22 Dec 2026 09:01:29 GMT",
-      "source": "Вёрстка",
-      "regions": [],
-      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
     },
     {
       "title": "Школьникам в одном регионе РФ запретят доступ к сайтам не из \"белого списка\" - RTVI",
@@ -1280,6 +1272,14 @@
         "Москва"
       ],
       "summary": "«Белые списки» не спасли: на подлете к Москве успели сбить уже 16 беспилотников Москвич Mag"
+    },
+    {
+      "title": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта - Хабр",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ud1NXSThZLWhUWnhPdHJRcGhCSGZ1WTItSVp4UnFtX2ZMeWZURTFmTkdCcEVhZVZ0OGxTelRlNmtqMFdVRFBueUYxdl9kcjVMVjlwRnpMYnU5OTRRUk1RMzg2NXE3U2vSAVhBVV95cUxOcnVheEF6Z3QyaS1saHp2UFVjb2JIUFM5VmxzX3NzVjBZRU5UWUxpcGVIeU81WktGNFc0TFdLdVluemhPcndyOG5seER0RkNNSmdWclNIbmcz?oc=5",
+      "date": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "source": "Хабр",
+      "regions": [],
+      "summary": "Белые списки: yandex.ru открыт, а виртуалка в Yandex Cloud закрыта Хабр"
     }
   ]
 }
