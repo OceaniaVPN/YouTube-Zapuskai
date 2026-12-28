@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:15:46+00:00",
+  "updatedAt": "2026-12-28T20:35:22+00:00",
   "reports": [
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
@@ -254,14 +254,6 @@
       "source": "Techora.ru",
       "regions": [],
       "summary": "Жители городов Чувашии два месяца ограничены «белым списком» мобильного интернета Techora.ru"
-    },
-    {
-      "title": "Более половины мобильного интернета в России уходит под белые списки - cisoclub",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEVkbTcyRGFMT19zS2ZabmRWZDlBaW1fTGxDemhQZUxVdFg2NUdGZEFBM0V5MXoyOS1TeU5ZYWZ3ZndjMzZmNk5xVVdDc09VSUlISXowVVd2OVJ2WHVVcHdlTjF4RFZqRXU0emNnbjlmbnNMWUpfWDVtRjlNZm5fM3pmci16bEFidDdpeWh3U0tHdw?oc=5",
-      "date": "Wed, 05 Aug 2026 07:00:00 GMT",
-      "source": "cisoclub",
-      "regions": [],
-      "summary": "Более половины мобильного интернета в России уходит под белые списки cisoclub"
     },
     {
       "title": "Минцифры расширило \"белый список\" работающих без мобильного интернета сервисов - Интерфакс",
@@ -610,6 +602,14 @@
       "source": "Новости Хабаровска",
       "regions": [],
       "summary": "«Белые списки» не спасают: без мобильного интернета остаются хабаровчане Новости Хабаровска"
+    },
+    {
+      "title": "Более половины мобильного интернета в России уходит под белые списки - cisoclub",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEVkbTcyRGFMT19zS2ZabmRWZDlBaW1fTGxDemhQZUxVdFg2NUdGZEFBM0V5MXoyOS1TeU5ZYWZ3ZndjMzZmNk5xVVdDc09VSUlISXowVVd2OVJ2WHVVcHdlTjF4RFZqRXU0emNnbjlmbnNMWUpfWDVtRjlNZm5fM3pmci16bEFidDdpeWh3U0tHdw?oc=5",
+      "date": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "source": "cisoclub",
+      "regions": [],
+      "summary": "Более половины мобильного интернета в России уходит под белые списки cisoclub"
     },
     {
       "title": "Власти Санкт-Петербурга ограничили мобильный интернет «белым списком» - Techora.ru",
