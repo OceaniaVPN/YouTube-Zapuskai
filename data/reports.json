@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T01:09:19+00:00",
+  "updatedAt": "2026-12-30T08:57:44+00:00",
   "reports": [
+    {
+      "title": "Мест почти нет. «Белый список» подошёл к техническому пределу, а в нём до сих пор числятся закрытые сервисы - SecurityLab.ru",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45YncwVE9xUUJGSFFjMWQ3Q2htZC04U1hCTUVzMl9WWVl1MlFIVmxZQjBobjdodl93RUdzNXR1Q1p3TkV6TExFNGx6ZEJ3THJOV0daaw?oc=5",
+      "date": "Wed, 30 Dec 2026 05:34:49 GMT",
+      "source": "SecurityLab.ru",
+      "regions": [],
+      "summary": "Мест почти нет. «Белый список» подошёл к техническому пределу, а в нём до сих пор числятся закрытые сервисы SecurityLab.ru"
+    },
     {
       "title": "НАУФОР просит включить в «белые списки» сайты и сервисы участников рынка ценных бумаг - Финам",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd05jV2JiUjVLNWpnV2ZTX3A1ZTVYekdKZFgxUHhQb0pUQU0tSjlvQ1F1MGVHVzhaNTZyTzZaZFNOTk9ESm9MVXBFd3dsMHRyd3EyM25LMHdzOGhIajlKb21RZ0pvUkFXWFhON2g2VGxtVzJ5XzZyUVBjMkhwUWF0UlBGNVNIODhfWm1FaWhNRmxqckVsYXlFNV9TWHNBZ04wcnJ5SG9uQVhKTEQzLW9WQmlBYXJPdjl1b1hkbHFzT1FWaDhpVVdiaEJDQl9qT3hvWUhYMTZ3RXQ?oc=5",
@@ -288,14 +296,6 @@
       "summary": "«ВетИС» и другие системы Россельхознадзора вошли в «белый список» и будут доступны при ограничениях мобильного интернета Ветеринария и жизнь"
     },
     {
-      "title": "5 способов, как сайту выжить, если в «белый список» Минцифры вас не пустили - Sostav.ru",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiZXRKbFBKMUstaWtvUktsMHAtVXRUa0VJUGRDV21xYWJmZVUwUnJlZFBoVmJTcUxxVHZhbTB0X2xnNnowRF9wc3p5LXF3cFREbWc?oc=5",
-      "date": "Wed, 01 Jul 2026 09:57:50 GMT",
-      "source": "Sostav.ru",
-      "regions": [],
-      "summary": "5 способов, как сайту выжить, если в «белый список» Минцифры вас не пустили Sostav.ru"
-    },
-    {
       "title": "«Белые списки» стали длиннее. Перечень работающих при блокировках сервисов расширился - CNews.ru",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUWFBMMDhCeFpUZlFZYldRbnJDem1FVGNkV21rcjROSDAzTXl3dVh0bURaRXMzX0RIdzZrOC1fdUhMVl94Y3NodmM3RUxpdWt1b0F6cUF4eERRVE5sZEh0aGhnQm9QeTUxTVRROU5YYWdLX0hBdVE?oc=5",
       "date": "Wed, 01 Apr 2026 07:00:00 GMT",
@@ -334,6 +334,14 @@
       "source": "AndroidInsider.ru",
       "regions": [],
       "summary": "Белые списки иностранных сайтов в России: зачем они нужны и как будут работать AndroidInsider.ru"
+    },
+    {
+      "title": "Как работают «белые списки» интернета на оккупированных территориях - tribune.com.ua",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FRHZzWm5WMy1GVHBZZ2lSOEVHbm5XN1FkaE1GM1FhUEJKQUtMVHVJYTZIN3hFdm5CZUs5MW9iRS16R0c5OUp0cE9Nc2hGS1h6Nk9ZVnpUZE12NGl2U195bGRiMGgzdUVMWTRjZ09VVjM?oc=5",
+      "date": "Tue, 29 Dec 2026 09:02:18 GMT",
+      "source": "tribune.com.ua",
+      "regions": [],
+      "summary": "Как работают «белые списки» интернета на оккупированных территориях tribune.com.ua"
     },
     {
       "title": "Сайты тульских министерств включили в «белый список»: они будут доступны при ограничениях интернета - Новости Новомосковск сегодня",
@@ -1062,6 +1070,14 @@
       "summary": "Минцифры попросило хостеров выделить IP из белого списка в подсети для закрытия лазейки Techora.ru"
     },
     {
+      "title": "5 способов, как сайту выжить, если в «белый список» Минцифры вас не пустили - Sostav.ru",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiZXRKbFBKMUstaWtvUktsMHAtVXRUa0VJUGRDV21xYWJmZVUwUnJlZFBoVmJTcUxxVHZhbTB0X2xnNnowRF9wc3p5LXF3cFREbWc?oc=5",
+      "date": "Thu, 01 Jan 1970 00:00:00 GMT",
+      "source": "Sostav.ru",
+      "regions": [],
+      "summary": "5 способов, как сайту выжить, если в «белый список» Минцифры вас не пустили Sostav.ru"
+    },
+    {
       "title": "В Зеленодольске второй день не работает мобильный интернет, доступны белые списки - Techora.ru",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sakYtRjRlcDZxNUdZSExkSlVTYWd5NGFxTmZUSTdqUzViNGJ1M01QRmh0QW94NVRnYVZRQ3pPU2dVdVpEQnNpanBfQ1k4SVlvRHI0UTFrUGtnSmRHTElMbXJ6UUhvR2tPd29NRmtMQ3JHLW9sNU5BWHVPSTM?oc=5",
       "date": "Sun, 23 Aug 2026 07:00:00 GMT",
@@ -1260,22 +1276,6 @@
       "source": "Правительство Брянской области",
       "regions": [],
       "summary": "«Белый список» сайтов от Минцифры Правительство Брянской области"
-    },
-    {
-      "title": "Обновился белый список сайтов Рунета: какие сервисы останутся доступны при ограничениях мобильного интернета - CyberMeta",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmFIaG9zV1RrOFk0TnM0SW90RFNYOW5UME9YZXZpRmtUQ3l4MVRRM19CLUZ1Rk10b3V4dVdrWnZVQU4zSTQwUEx0bUV3d0lzS2VuTUxYcGVsWnkwckZockUtZmM4ZXRIYUc2aC1QOGIzZFV1Y0s3SGQyUjdZSDJaT2ZWYWxWZFRaRU1saFBBeHN0SGJnYnFsQ3hoLWpDdktRZWQwajE0TVpYRmFjc3U1aDFjZUVJM3pLTF9WQVQ1Tmk0UmMtd0pzWG9QSm1yNGJXc185bUNHb1VIbU5FSlF2bDNn?oc=5",
-      "date": "Sat, 15 Nov 2025 08:00:00 GMT",
-      "source": "CyberMeta",
-      "regions": [],
-      "summary": "Обновился белый список сайтов Рунета: какие сервисы останутся доступны при ограничениях мобильного интернета CyberMeta"
-    },
-    {
-      "title": "Места почти закончились: в белые списки Рунета запихнули уже более 900 ресурсов - GoHa.Ru",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVEJPSUJUZG9DRnpEWmw4eTJiZVZsZWhqYVpJMmNNZmwxWlR6a1IzbTl0Y1FsQ3RGWV9NN1pOdlk3OThEX1JOTTFMRDRReWlTNlFHVnNMNVRsYXB2QV9QUjJHaGpPU0h2bXJpTDV1RngySEFuRmh0eG5HOTZGNmtacHhlZzRTV05hbXE3VFZDaVBRMDFZUFIzSGpqSjJ2aEZRb01zMjNJNWNTaFk?oc=5",
-      "date": "Sat, 14 Nov 2026 15:56:41 GMT",
-      "source": "GoHa.Ru",
-      "regions": [],
-      "summary": "Места почти закончились: в белые списки Рунета запихнули уже более 900 ресурсов GoHa.Ru"
     }
   ]
 }
