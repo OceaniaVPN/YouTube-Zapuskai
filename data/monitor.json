@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2027-01-01T17:55:50+00:00",
-  "lastSuccessAt": "2027-01-01T17:55:50+00:00",
+  "lastAttemptAt": "2027-01-01T23:11:51+00:00",
+  "lastSuccessAt": "2027-01-01T23:11:51+00:00",
   "error": "Часть источников недоступна; успешные источники сохранены.",
   "details": [
     "Монитор Рунета: недоступно страниц 1 из 85"
@@ -10,7 +10,7 @@
   "totalFeeds": 7,
   "reportsFound": 79,
   "shutdownApiOk": true,
-  "shutdownApiUpdatedAt": "2027-01-01T20:49:00+03:00",
+  "shutdownApiUpdatedAt": "2027-01-02T02:07:00+03:00",
   "shutdownApiRegionsWithSignals": 0,
   "attribution": "shutdown.fyi / Монитор Рунета — На связи",
   "shutdownApiRegionsTotal": 85,
@@ -21,7 +21,7 @@
   "monitorRunetRegionsWithWhitelist": 58,
   "monitorRunetRegionsConfirmedNoRestriction": 0,
   "taucloudOk": true,
-  "taucloudCheckedAt": "2027-01-01T17:55+00:00",
+  "taucloudCheckedAt": "2027-01-01T23:10+00:00",
   "taucloudMeasuredDistricts": 10,
   "taucloudRegionsMapped": 67
 }
