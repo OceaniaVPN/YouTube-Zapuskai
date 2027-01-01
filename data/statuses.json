@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:09:44+00:00",
+  "updatedAt": "2027-01-01T09:13:23+00:00",
   "regions": {
     "москва": "possible",
     "санкт-петербург": "confirmed",
@@ -12,6 +12,7 @@
     "ростовская область": "possible",
     "челябинская область": "possible",
     "нижегородская область": "confirmed",
+    "самарская область": "confirmed",
     "красноярский край": "possible",
     "новосибирская область": "possible",
     "воронежская область": "possible",
@@ -68,7 +69,6 @@
     "республика марий эл": "confirmed",
     "оренбургская область": "confirmed",
     "пензенская область": "confirmed",
-    "самарская область": "confirmed",
     "ханты-мансийский автономный округ": "possible",
     "томская область": "possible",
     "республика тыва": "possible",
@@ -166,6 +166,14 @@
       "lastNotedDay": "30 декабря",
       "lastNotedDate": "2026-12-30",
       "url": "https://shutdown.fyi/kogda-vklyuchat-internet/nizhegorodskaya-oblast/"
+    },
+    "самарская область": {
+      "restrictionDays": 14,
+      "periodDays": 14,
+      "whitelistDays": 14,
+      "lastNotedDay": "30 декабря",
+      "lastNotedDate": "2026-12-30",
+      "url": "https://shutdown.fyi/kogda-vklyuchat-internet/samarskaya-oblast/"
     },
     "красноярский край": {
       "restrictionDays": 14,
@@ -705,7 +713,7 @@
     }
   },
   "taucloud": {
-    "checkedAt": "2027-01-01T01:09+00:00",
+    "checkedAt": "2027-01-01T09:12+00:00",
     "url": "https://taucloud.ru/belye-spiski/karta",
     "districts": {
       "ЦФО": {
@@ -795,7 +803,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -806,7 +814,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -817,7 +825,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -828,7 +836,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -839,7 +847,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -850,7 +858,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -861,7 +869,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -872,7 +880,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -883,7 +891,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -894,7 +902,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -905,7 +913,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -916,7 +924,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -927,7 +935,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -938,7 +946,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -949,7 +957,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -960,7 +968,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -971,7 +979,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -982,7 +990,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -993,7 +1001,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1004,7 +1012,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1015,7 +1023,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1026,7 +1034,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1037,7 +1045,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1048,7 +1056,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1059,7 +1067,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1070,7 +1078,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1081,7 +1089,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1092,7 +1100,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1103,7 +1111,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1114,7 +1122,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1125,7 +1133,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1136,7 +1144,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1147,7 +1155,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1158,7 +1166,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1169,7 +1177,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1180,7 +1188,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1191,7 +1199,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1202,7 +1210,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1213,7 +1221,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1224,7 +1232,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1235,7 +1243,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1246,7 +1254,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1257,7 +1265,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1268,7 +1276,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1279,7 +1287,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1290,7 +1298,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1301,7 +1309,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1312,7 +1320,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1323,7 +1331,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1334,7 +1342,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1345,7 +1353,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1356,7 +1364,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1367,7 +1375,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1378,7 +1386,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1389,7 +1397,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1400,7 +1408,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1411,7 +1419,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1422,7 +1430,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1433,7 +1441,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1444,7 +1452,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1455,7 +1463,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1466,7 +1474,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1477,7 +1485,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1488,7 +1496,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1499,7 +1507,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1510,7 +1518,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       },
@@ -1521,7 +1529,7 @@
         "activeOperators": null,
         "disabledOperators": null,
         "measuredOperators": null,
-        "checkedAt": "2027-01-01T01:09+00:00",
+        "checkedAt": "2027-01-01T09:12+00:00",
         "url": "https://taucloud.ru/belye-spiski/karta",
         "level": "district"
       }
