@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:13:23+00:00",
+  "updatedAt": "2027-01-01T17:55:50+00:00",
   "reports": [
-    {
-      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
-      "date": "Wed, 30 Dec 2026 20:03:26 GMT",
-      "source": "Вёрстка",
-      "regions": [],
-      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
-    },
     {
       "title": "Белый список сайтов в России в 2027 году: сравнение МТС, Билайна, МегаФона и Т2 - SecurityLab.ru",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96TjJhUHpBdllOUEdvTGdGYzRtZ01jQmxzODdmRWJZN3pFN241UDVSdndDemNISEtkSmNyMWRnM3FOTFVtangwcTVBVmUxS2lXREtqV0FxbFRpbF96VHhSRVR6azJ3RFdGVHBMNFE4aXE?oc=5",
@@ -688,6 +680,14 @@
       "summary": "«Белые списки»: в Петербурге резко выросло число жалоб на мобильный интернет ФОНТАНКА.ру"
     },
     {
+      "title": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» - Вёрстка",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBxOUpfdTdvSzk5WldwRnJXQWhqNFNjdzd1cUVheC0zQzE5SHJGY1RWTVVxcG9lbzVLaUdQeUZnOFYtbTRwWWc3QjFnRTgwMVI5OWhlTkRJMEIxcFVOeXJ1MDBzRnFLT2FDSzU1TkxXYUI5V3FnLXE4cUpuRlY4ZWFWUkhHbWdROU0xX291eDZVR2dPQmpPOE9ZRjcxd19Ib1dUZGZLelB3LUJEY3Fhb0RYMDhJNVk?oc=5",
+      "date": "Thu, 31 Dec 2026 17:48:24 GMT",
+      "source": "Вёрстка",
+      "regions": [],
+      "summary": "Минцифры начало борьбу с VPN-сервисами, использующими инфраструктуру сайтов из «белого списка» Вёрстка"
+    },
+    {
       "title": "Это был непростой год — 2026: перебои со связью и «белые списки» — 10-е место - Тульские новости",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BT005ZFlKb09UR1I3aXBmYVhsWUotT2dTemQ0VUNVT2lZZEx4bURRSGhCMmRtZGhaelVOSnkxM2ltR3J5dERETk1ZVQ?oc=5",
       "date": "Thu, 31 Dec 2026 13:04:49 GMT",
@@ -1180,16 +1180,6 @@
       "summary": "В Архангельской области и Коми ввели белые списки для мобильного интернета Techora.ru"
     },
     {
-      "title": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики - GoHa.Ru",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHhDQWtOLTBRNDlnVDNwcDVBS3pHdVNYTmY1RjhudWJqNmxKcGNWb2pQVmw4bTViTU1RMzU0aDhfVFRLZHIzVHpiVUtfX1pZUXJySkNSNFpfMm11UU80amhla3dlMmJRbVJLWmt6T3Z3bFo4RW5uNlZNakVmSVFuWDhmamxuTHlnU1NidnpyNTFBS1NQcDUwLWxXZ0N1YTNXTDVVZXRmQmFNa2FOME9teWlrb2lpUU9xT1JPS1JWcTQ0UHJ4dUh6WG10OFdOcWdRUjVVRjNfSXVFSURtRHBBMndJRjQxRkdMcW4tXzJSWHRqYUpkRURr?oc=5",
-      "date": "Sat, 26 Dec 2026 23:15:43 GMT",
-      "source": "GoHa.Ru",
-      "regions": [
-        "Республика Тыва"
-      ],
-      "summary": "Минцифры России разрабатывает единые прозрачные правила для включения интернет-ресурсов в белый список — у ФСБ ко многим есть вопросики GoHa.Ru"
-    },
-    {
       "title": "В Казани 26 декабря пропал мобильный интернет, работают белые списки - Techora.ru",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtc0ZxZmZ2Q3gteUFWNmxGTzMyMHB4N1ltV0ZROXgzNnB3Znl5NXM2c1lnNkMtczRqU1o5MDFHX1VMM3NReWZ1a0RlNGVZaDhCa21DQW9rb1dlNEJ6VGNCRng3SDBMVU51ZFhfcWFuQjRtVGViS3Fsc0hsNA?oc=5",
       "date": "Sat, 26 Dec 2026 20:05:13 GMT",
@@ -1276,6 +1266,14 @@
         "Москва"
       ],
       "summary": "Домашний интернет замедлится: в Москве массово внедряют \"белые списки\" RTVI"
+    },
+    {
+      "title": "Опубликовали «белый список» доступных интернет‑ресурсов в Тамбовской области - Притамбовье",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2hpMFhjanJZYWpxSVlYU3BxODZOVkNoNWhERG5wVHdlRVhlTzU5MHUtc1o0VzhPam1XWkhiQlhyaDlPVFlUVU0zLWNDWHlwUHBZWkg4LXo1MlFHZHpKNy1ueEhaSS10dkhLdFhHSUREYUhheVlfMUVldnNIQmpLUm1sNWN3T2hteFYyUEl4VWxldXo1UjBDdm50Z1BZeXp2TnhQSVdjc1lWZU9IbmFJTjQwZ0ZBWGFCNUxmS3l4RzBKeXJCbHVF?oc=5",
+      "date": "Sat, 20 Jun 2026 07:00:00 GMT",
+      "source": "Притамбовье",
+      "regions": [],
+      "summary": "Опубликовали «белый список» доступных интернет‑ресурсов в Тамбовской области Притамбовье"
     }
   ]
 }
